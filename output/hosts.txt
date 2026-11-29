@@ -1,7 +1,7 @@
-# Version: 2026-11-29 09:26:27
+# Version: 2026-11-30 01:00:39
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 31308
+# Total domains: 31302
 
 0.0.0.0	!
 0.0.0.0	!
@@ -16024,7 +16024,6 @@
 0.0.0.0	api.leadbolt.net
 0.0.0.0	api.liumingye.cn
 0.0.0.0	api.luckyorange.com
-0.0.0.0	api.megvii.com
 0.0.0.0	api.mixpanel.com
 0.0.0.0	api.mobgi.com
 0.0.0.0	api.mobula.sdk.duapps.com
@@ -16075,7 +16074,6 @@
 0.0.0.0	api.us.hismarttv.com
 0.0.0.0	api.usercentrics.eu
 0.0.0.0	api.userstyles.org
-0.0.0.0	api.verify.mob.com
 0.0.0.0	api.viglink.com
 0.0.0.0	api.vip.ptqy.gitv.tv
 0.0.0.0	api.voiceads.cn
@@ -16091,7 +16089,6 @@
 0.0.0.0	api.xyhx.org
 0.0.0.0	api.y.igexin.com
 0.0.0.0	api.yfanads.com
-0.0.0.0	api.youtu.qq.com
 0.0.0.0	api.youxiaoad.com
 0.0.0.0	api.yunxish.com
 0.0.0.0	api.zhihu.com/ab/*
@@ -16768,7 +16765,6 @@
 0.0.0.0	bdsp.x.jd.com
 0.0.0.0	bdtongfei.cn
 0.0.0.0	bduserlog.eastmoney.com
-0.0.0.0	bdxiguaimg.com
 0.0.0.0	bdyingxiaocms.cdn.bcebos.com
 0.0.0.0	bea-s.dinghuoche.com
 0.0.0.0	beacon-api.aliyuncs.com
@@ -25150,7 +25146,6 @@
 0.0.0.0	oplustrust.com
 0.0.0.0	opnked*.xyz
 0.0.0.0	oppoer.me
-0.0.0.0	oppopay.com
 0.0.0.0	opportunarch.iqiyi.com
 0.0.0.0	opt5588.nvqiucq.com
 0.0.0.0	optaim.com
@@ -25452,7 +25447,6 @@
 0.0.0.0	pass1.soogif.com
 0.0.0.0	pass2.soogif.com
 0.0.0.0	passport-log.youku.com
-0.0.0.0	passport.kuaishou.com
 0.0.0.0	passwordrecovery.cn
 0.0.0.0	passwz.com
 0.0.0.0	paster-cmp.hismarttv.com
@@ -28351,6 +28345,7 @@
 0.0.0.0	tianyanzs.com
 0.0.0.0	tianyuewangluo.top
 0.0.0.0	ticcdn.com
+0.0.0.0	tieba.baidu.com##.wake-app-btn
 0.0.0.0	tifyeldi.top
 0.0.0.0	tikimg.cc
 0.0.0.0	time.video.iqiyi.com
@@ -28566,7 +28561,6 @@
 0.0.0.0	trackjs.com
 0.0.0.0	tracklog.58.com
 0.0.0.0	tracktp.sigmob.cn
-0.0.0.0	trade.taobao.com
 0.0.0.0	tradeadexchange.com
 0.0.0.0	tradeccl.com
 0.0.0.0	tradplus.cn
