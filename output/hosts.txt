@@ -1,4 +1,4 @@
-# Version: 2026-12-02 13:57:12
+# Version: 2026-12-03 18:25:13
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
 # Total domains: 31302
@@ -25861,6 +25861,7 @@
 0.0.0.0	profile.ssp.rambler.ru
 0.0.0.0	profitablecpmratenetwork.com
 0.0.0.0	program.xinchacha.com
+0.0.0.0	projectinfinity-x.com#@#[class$="ads-container"]
 0.0.0.0	projectwonderful.com
 0.0.0.0	prokyrn.icu
 0.0.0.0	prom-sdkv2.jysper.net
@@ -28345,7 +28346,6 @@
 0.0.0.0	tianyanzs.com
 0.0.0.0	tianyuewangluo.top
 0.0.0.0	ticcdn.com
-0.0.0.0	tieba.baidu.com##.wake-app-btn
 0.0.0.0	tifyeldi.top
 0.0.0.0	tikimg.cc
 0.0.0.0	time.video.iqiyi.com
