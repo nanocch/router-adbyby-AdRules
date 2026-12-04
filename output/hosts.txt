@@ -1,7 +1,7 @@
-# Version: 2026-12-03 18:25:13
+# Version: 2026-12-04 18:22:25
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 31302
+# Total domains: 31304
 
 0.0.0.0	!
 0.0.0.0	!
@@ -19067,6 +19067,7 @@
 0.0.0.0	dss0.bdstatic.com
 0.0.0.0	dstbekdf.xyz
 0.0.0.0	dstbunkfw.xyz
+0.0.0.0	dstmsz.click
 0.0.0.0	dsxdn.com
 0.0.0.0	dt.adsafeprotected.com
 0.0.0.0	dt243100.com
@@ -25524,6 +25525,7 @@
 0.0.0.0	pegasus.cmcm.com
 0.0.0.0	pei-ads.playboy.com
 0.0.0.0	pejrq.xyz
+0.0.0.0	pemsrv.com
 0.0.0.0	pendo.io
 0.0.0.0	pengauto.cn
 0.0.0.0	peplle.cn
