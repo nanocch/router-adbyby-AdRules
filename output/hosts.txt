@@ -1,7 +1,7 @@
-# Version: 2026-12-08 05:59:39
+# Version: 2026-12-09 04:39:09
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 31304
+# Total domains: 31319
 
 0.0.0.0	!
 0.0.0.0	!
@@ -10244,6 +10244,7 @@
 0.0.0.0	142.251.170.188
 0.0.0.0	142.251.8.188
 0.0.0.0	142904.com
+0.0.0.0	143.cc
 0.0.0.0	14370.net
 0.0.0.0	144.dragonparking.com
 0.0.0.0	146.75.48.133
@@ -10340,6 +10341,7 @@
 0.0.0.0	192.0.80.242
 0.0.0.0	192.0.80.242
 0.0.0.0	1933000.com
+0.0.0.0	197kpdz.com
 0.0.0.0	199221.top
 0.0.0.0	1biqug.com/js/ajax.js
 0.0.0.0	1d1px.net
@@ -10409,6 +10411,7 @@
 0.0.0.0	2020mustang.com
 0.0.0.0	2022facaiabc9.xyz
 0.0.0.0	2024111518.xiaoyaoge25.top
+0.0.0.0	2028.com
 0.0.0.0	202m.com
 0.0.0.0	2034kp.vip
 0.0.0.0	203710.com
@@ -10471,6 +10474,7 @@
 0.0.0.0	24smi.net
 0.0.0.0	25.y25287524.vip
 0.0.0.0	25.y25718211.vip
+0.0.0.0	254kpdz.com
 0.0.0.0	256kpdz.com
 0.0.0.0	256ppp.com
 0.0.0.0	26.26678381.vip
@@ -10507,6 +10511,7 @@
 0.0.0.0	2pogg4c.cn
 0.0.0.0	2qpqwkx.cn
 0.0.0.0	2rwonuh.com
+0.0.0.0	2sm5n37w3l.moxfyzi.net
 0.0.0.0	2u3v4w5x6y.com
 0.0.0.0	2vjtskggs3agibm0o7cc9d28ubvk0cmgd9j87nv7uchurn61a50vvtef.weilayun.com
 0.0.0.0	2vqgtxw.cn
@@ -10522,6 +10527,7 @@
 0.0.0.0	30350f.com
 0.0.0.0	30407799.com
 0.0.0.0	30ampj.com
+0.0.0.0	30es.cc
 0.0.0.0	31.216.145.5
 0.0.0.0	31.media.tumblr.com
 0.0.0.0	312036.com
@@ -17539,6 +17545,7 @@
 0.0.0.0	cdn.weiye.net
 0.0.0.0	cdn.wuxiqiangheng.com
 0.0.0.0	cdn.wwads.cn
+0.0.0.0	cdn.xedwnq.top
 0.0.0.0	cdn.xianchengyou.com
 0.0.0.0	cdn.xiangkanwang.com
 0.0.0.0	cdn.xianliao.me
@@ -20736,6 +20743,7 @@
 0.0.0.0	hacde3.icu
 0.0.0.0	hacde5.icu
 0.0.0.0	hacde6.icu
+0.0.0.0	hacg.icu
 0.0.0.0	hackeraa.xyz
 0.0.0.0	hadesleta.com
 0.0.0.0	haejkmm.cn
@@ -20827,6 +20835,7 @@
 0.0.0.0	hcl.baidu.com
 0.0.0.0	hcreditx.com
 0.0.0.0	hcvegu.com
+0.0.0.0	hd-static.wieuc.com
 0.0.0.0	hd.jiedaibao.com
 0.0.0.0	hd.xiaojukeji.com
 0.0.0.0	hd.ylddq.com
@@ -20993,6 +21002,7 @@
 0.0.0.0	hlrcv.stage.adobe.com
 0.0.0.0	hlryzsqo.icu
 0.0.0.0	hlzyb.cn
+0.0.0.0	hm-tjj.1vztxr.com
 0.0.0.0	hm.baidu.com
 0.0.0.0	hm.l.qq.com
 0.0.0.0	hmcubp.top
@@ -27459,6 +27469,7 @@
 0.0.0.0	slfango.ltd
 0.0.0.0	slib.tvmao.cn
 0.0.0.0	slides.discovery.tom.com
+0.0.0.0	sliehjgflisjnfe.672163.coupons
 0.0.0.0	slink.gifshow.com
 0.0.0.0	slink.ksapisrv.com
 0.0.0.0	slog.sina.cn
@@ -28285,6 +28296,7 @@
 0.0.0.0	tfzozf.xyz
 0.0.0.0	tg.1155t.cn
 0.0.0.0	tg.52digua.com
+0.0.0.0	tg.cn
 0.0.0.0	tg.jifen.2345.com
 0.0.0.0	tg.loclog.cn
 0.0.0.0	tg.m.37.com
@@ -28710,6 +28722,8 @@
 0.0.0.0	tw.juyu.app
 0.0.0.0	tw.pub.vpon.com
 0.0.0.0	tw13b093.sandai.net
+0.0.0.0	tw35.cc
+0.0.0.0	tw42.cc
 0.0.0.0	twb98.com
 0.0.0.0	twbymc.cn
 0.0.0.0	twcczhu.com
@@ -30015,6 +30029,7 @@
 0.0.0.0	wxsnsdy.wxs.qq.com
 0.0.0.0	wxsnsdythumb.wxs.qq.com
 0.0.0.0	wxtz.houmags.com
+0.0.0.0	wxunz.275976.coupons
 0.0.0.0	wxwm1.ikuailian.com
 0.0.0.0	wxwm2.ikuailian.com
 0.0.0.0	wy.ce22d.cn
