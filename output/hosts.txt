@@ -1,7 +1,7 @@
-# Version: 2026-12-11 09:43:32
+# Version: 2026-12-12 09:41:49
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 31409
+# Total domains: 31408
 
 0.0.0.0	!
 0.0.0.0	!
@@ -10470,6 +10470,7 @@
 0.0.0.0	23.53.35.202
 0.0.0.0	23.53.35.204
 0.0.0.0	23.58.97.230
+0.0.0.0	230b2a2545cfa773.queniuck.com
 0.0.0.0	233wo.com
 0.0.0.0	2345.cn
 0.0.0.0	2345api.dftoutiao.com
@@ -16083,7 +16084,7 @@
 0.0.0.0	api.push.daoyoudao.com
 0.0.0.0	api.push.le.com
 0.0.0.0	api.qcmm07.com
-0.0.0.0	api.qishui.com.230b2a2545cfa773.queniuck.com
+0.0.0.0	api.qishui.com
 0.0.0.0	api.qttunion.com
 0.0.0.0	api.qvpublish.com
 0.0.0.0	api.ra2.xlmc.sec.miui.com
@@ -20875,7 +20876,6 @@
 0.0.0.0	hcbmq.cn
 0.0.0.0	hccms.com.cn
 0.0.0.0	hcdjy.xyz
-0.0.0.0	hcdnw123.vip.foreign.cdnhwcibv122.com
 0.0.0.0	hchh.capmvb.net
 0.0.0.0	hciea.xyz
 0.0.0.0	hcl.baidu.com
@@ -28307,7 +28307,6 @@
 0.0.0.0	tdcv3.talkingdata.net
 0.0.0.0	tdid.m.qq.com
 0.0.0.0	tdigcw.com
-0.0.0.0	tdnsstic1.cn
 0.0.0.0	tdrec.youku.com
 0.0.0.0	tdsdk.cpatrk.net
 0.0.0.0	tdsdk.xdrig.com
