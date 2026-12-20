@@ -1,13 +1,13 @@
-# Version: 2026-12-20 07:13:59
+# Version: 2026-12-20 22:41:35
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 31844
+# Total domains: 31822
 
 ! ==============================================
 ! Homepage: https://github.com/qq5460168/AD886
-! Last Updated: 2026-12-20 00:31:29（北京时间）
+! Last Updated: 2026-12-20 11:41:11（北京时间）
 ! Title: 酷安广告规则
-! Total count: 31923
+! Total count: 31901
 ! by: 酷安@那个谁520
 ! 📋 规则来源：5460
 ! 📋 规则来源：AdRules DNS Filter
@@ -296,7 +296,6 @@
 *martrix_bbs.gif
 *martrix_bbs.jpg
 *msg.qy.net
-*novelapp.fqnovelvod.com
 *pangolin*toutiao*.com
 *push.mini1.cn
 *stun.kugou.com
@@ -14579,6 +14578,7 @@ a.mct01.com
 a.mjlnbx.cn
 a.nanhuwang.com
 a.nowscore.com
+a.qchannel03.cn
 a.qiao024.com
 a.qinghua5.com
 a.realsrv.com
@@ -14734,6 +14734,7 @@ abtest-ch.snssdk.com
 abtest-z.qtfm.cn
 abtest.ai
 abtest.alibaba.com
+abtest.volceapplog.com
 abtest.ytkjsh.com
 abtest3-misc-hl.zijieapi.com
 abtest3-misc-lf.zijieapi.com
@@ -14809,6 +14810,7 @@ ad-api.adn-plus.com.cn
 ad-api.morefreegame.com
 ad-audit-provider.soulapp.cn
 ad-beta.flipboard.com
+ad-brand-activity.soulapp.cn
 ad-brix.com
 ad-cdn.qingting.fm
 ad-cdn.qtfm.cn
@@ -14827,6 +14829,7 @@ ad-ga.nocode.com
 ad-gb.mgid.com
 ad-ggtg-api.37.com.cn
 ad-h5-cdn.soulapp.cn
+ad-h5-fe.soulapp-inc.cn
 ad-h5-station-cdn.soulapp.cn
 ad-imp.hismarttv.com
 ad-locus.com
@@ -15042,6 +15045,7 @@ ad.slutload.com
 ad.smaato.net
 ad.smartclip.net
 ad.sohu.com
+ad.soulapp.cn
 ad.spielothek.so
 ad.spreaker.com
 ad.stsywl.com
@@ -15811,6 +15815,7 @@ adxpansion.com
 adxserver.ad.cmvideo.cn
 adxst.vivo.com.cn
 adxstatic.vivo.com.cn
+adxtool.sigmob.cn
 adxvip.com
 adytx.com
 adyun.com
@@ -15997,6 +16002,7 @@ alicoccdncnc-xn.inter.71edge.com
 alicoccdnct-xn.inter.71edge.com
 alictibet.com
 alienskins.cn
+alink.volceapplog.com
 alipay.dajiadou6.com
 aliqqjd.cn
 alisinak.com
@@ -16188,34 +16194,22 @@ api-ad.kajicam.com
 api-adservices.apple.com
 api-adx.52qumao.com
 api-cfg.52qumao.com
-api-cloudfalcon.hismarttv.com
-api-cn.open.heytapmobi.com
 api-dc-prod-008.cyou
 api-dc2-prod-02.cyou
 api-dc2-prod-08.cyou
-api-dynhost.hismarttv.com
-api-e189.21cn.com
 api-eas.52qumao.com
 api-fc.dutils.com
 api-flow.flyme.cn
 api-fp-retry-bj.fengkongcloud.com
 api-gd.hiaiabc.com
-api-gps.hismarttv.com
-api-gw.wtzw.com
 api-htp.beizi.biz
 api-nxs-v4.mentamob.com
 api-p1.yksdks.com
 api-p4.yksdks.com
 api-push.in.meizu.com
-api-sc.wtzw.com
-api-share.mob.com
-api-shoppingguider.hismarttv.com
 api-shoulei-ssl.xunlei.com
 api-t.iqiyi.com
-api-ucc.soulapp.cn
-api-unisearch.hismarttv.com
 api-v3.mentamob.com
-api-vidaaasst.hismarttv.com
 api-yuedu.iqiyi.com
 api-zhibo.qtfm.cn
 api.0.0.0.0.cn
@@ -16250,7 +16244,6 @@ api.branch.io
 api.bs.zui.com
 api.bugly.qq.com
 api.bugsnag.com
-api.chcatv.hismarttv.com
 api.cmt.mob.com
 api.coolguang.com
 api.cupid.iqiyi.com
@@ -16264,23 +16257,16 @@ api.dreamfull.cn
 api.dsp.yhd.com
 api.e.kuaishou.cn
 api.e.kuaishou.com
-api.eu.hismarttv.com
-api.euro.hismarttv.com
 api.exc.mob.com
 api.faba.pw
-api.fanqiesdk.com
 api.flagsmith.com
-api.fqnovel.com
 api.fu.xcultur.com
 api.g1.junfull.com
 api.g2.junfull.com
 api.game.letvstore.com
 api.gi.igexin.com
-api.globalphone.hismarttv.com
 api.goulegu.com
 api.growingio.com
-api.higame.hismarttv.com
-api.hismarttv.com
 api.honeybadger.io
 api.hpplay.com.cn
 api.htp.hubcloud.com.cn
@@ -16301,7 +16287,6 @@ api.koudaikj.com
 api.kurobbs.com/config/getOpenScreen*
 api.kwaizt.com
 api.leadbolt.net
-api.liumingye.cn
 api.luckyorange.com
 api.mixpanel.com
 api.mobgi.com
@@ -16316,14 +16301,12 @@ api.open.adsaide.cn
 api.optimizely.com
 api.packmusicpro.fun
 api.pingstart.com
-api.playlet.qq.com
 api.ppoi.org
 api.primecaster.net
 api.privacy-center.org
 api.push.daoyoudao.com
 api.push.le.com
 api.qcmm07.com
-api.qishui.com
 api.qttunion.com
 api.qvpublish.com
 api.ra2.xlmc.sec.miui.com
@@ -16332,15 +16315,12 @@ api.rees46.com
 api.revenuads.com
 api.rideraid.net
 api.rlcdn.com
-api.sa.hismarttv.com
 api.scwsf.com
 api.segment.io
 api.shanghailingye.cn
-api.share.mob.com
 api.shuzilm.cn
 api.similarweb.com
 api.sina.cn
-api.sm.cn
 api.ssp.xcultur.com
 api.statsig.com
 api.taboola.com
@@ -16352,7 +16332,6 @@ api.tw06.xlmc.sec.miui.com
 api.ujian.cc
 api.umengcn.org
 api.uniplayad.com
-api.us.hismarttv.com
 api.usercentrics.eu
 api.userstyles.org
 api.viglink.com
@@ -16393,12 +16372,6 @@ api2.e.kuaishou.com
 api2.kwaixiaodian.com
 api2.play.cn
 api3-normal-c.amemv.com
-api3-normal-hl.fqnovel.com
-api3-normal-lf.fqnovel.com
-api3-normal-lq.fqnovel.com
-api5-normal-hl.fqnovel.com
-api5-normal-lf.fqnovel.com
-api5-normal-lq.fqnovel.com
 api5-normal-quic-lf.ixigua.com
 api5-normal-sinfonlineb.dcarapi.com
 api7.tuisong.baidu.com
@@ -16426,6 +16399,7 @@ apm-log-upload-os.hoyoverse.com
 apm-track.xiaohongshu.com
 apm.suning.cn
 apmebf.com
+apmplus.hybrid.cn
 apmplus.volces.com
 apnmedia.ask.com
 apns.ios.ijinshan.com
@@ -17905,6 +17879,7 @@ cfg.imtt.qq.com
 cfgc.flysleep.cn
 cftcredit.com
 cftmiijeth7.com
+cg.oceanengine.com
 cgcr.wtzw.com
 cgdyw.net/xx/
 cgi.connect.qq.com
@@ -18599,6 +18574,7 @@ d.kugou.com
 d.ligatus.com
 d.meituan.net
 d.mingyihui.net
+d.qchannel03.cn
 d.reddit.com
 d.rexuebi.com
 d.ruiwen.com
@@ -18944,7 +18920,6 @@ despiteto.com
 destc10.icu
 destc8.icu
 detail-adsapi.vivo.com.cn
-detect.hismarttv.com
 detect.mb.qq.com
 detuns.com
 dev-push.m.youku.com
@@ -19257,6 +19232,7 @@ doubleclick.com
 doubleclick.ctfile.com
 doubleclick.net
 doubleclick.tv002.com
+doublejump.top
 doubleplay-conf-yql.media.yahoo.com
 doubleverify.cn
 doubleverify.com
@@ -19278,8 +19254,6 @@ down.xiazaidc.com
 down.xiazaiyuan.net
 downali.game.uc.cn
 downlaod.xiaocen.com
-download-juui-plugin.hismarttv.com
-download-upgrade.hismarttv.com
 download.123cw.cn
 download.2345.cn/2345yd1/apk/
 download.2345.com
@@ -19374,6 +19348,7 @@ dsp-api-cn.metricslinks.com
 dsp-click.youdao.com
 dsp-impr.youdao.com
 dsp-impr2.youdao.com
+dsp-test-x.jd.com
 dsp-x.jd.com
 dsp-x.jd.com.gslb.qianxun.com
 dsp.adfarm1.adition.com
@@ -19766,7 +19741,6 @@ eajyy.com
 eamqbaqzaewwq.top
 eap.big5.enorth.com.cn
 eap.enorth.com.cn
-eapi.tymcdn.com
 earmasterchina.cn
 easyrecoverychina.com
 eaus2watcab01.blob.core.windows.net
@@ -19951,16 +19925,13 @@ erwdesf.com
 erwqw.zh1155.com
 erwr.ydjskvpd.com
 esanciw.top
-esdk.tymcdn.com
 esgher.fun
 esgher.site
 eslbahw.top
-esmapi.dangbei.net
 espn-ak.starwave.com
 esptj.com
 esrpxyahzna.bid
 estcruden.biz
-esw.tymcdn.com
 et-eus.w.inmobi.com
 et.tanx.com
 etahub.com
@@ -20048,12 +20019,6 @@ eyd77s.com
 eye.swfchan.com
 eyouv.cn
 eyq3nog.icu
-eyungameapi.tymcdn.com
-eyungamesdk.tymcdn.com
-eyungamesw.tymcdn.com
-eyunosapi.tymcdn.com
-eyunossdk.tymcdn.com
-eyunossw.tymcdn.com
 ez33.org.cn
 ez4.cn
 ezine.oupeng.com
@@ -20178,6 +20143,7 @@ fcqztan.cn
 fcsass.org.cn
 fd.anzhi.com
 fd.qchannel03.cn
+fd2.qchannel03.cn
 fd7c.com
 fddxbn.xyz
 fdgem.com
@@ -21445,6 +21411,8 @@ hthvip1902.com
 htienlu.top
 htjrlm.com
 htjsk.com
+htls.umeng.com
+htls.umengcloud.com
 html.350.com
 html.sunday8.com
 html.yuntzs.com
@@ -22445,6 +22413,7 @@ jihehuaban.com
 jihehuaban.com.cn
 jihq.mm51-tbsg1542.cc
 jimeilm.com
+jimu.tuia.cn
 jinbao888.com
 jindu179.com
 jing.58.com
@@ -23333,7 +23302,6 @@ lf3-analytics.bytescm.com
 lf3-developer.bytemastatic.com
 lf3-orange.byteorge.com
 lf3-reading.fqnovelpic.com
-lf3-reading.fqnovelstatic.com
 lf3-sf-be-pack-sign.pglstatp-toutiao.com
 lf3-short.bytetos.com
 lf3-webcastcdn-tos-sign.douyinstatic.com
@@ -23556,6 +23524,7 @@ log-alibaba-taobao-douyin.cdn.bcebos.com
 log-api-mn.huxiu.com
 log-api.caoliao.net
 log-api.huxiu.com
+log-api.oceanengine.com
 log-api.pangolin-sdk-toutiao-b.com
 log-api.pangolin-sdk-toutiao.com
 log-auth.zztfly.com
@@ -23604,6 +23573,7 @@ log.node.minigame.qq.com
 log.outbrain.com
 log.pinterest.com
 log.popin.cc
+log.qchannel03.cn
 log.qishui.com
 log.snssdk.com
 log.snssdk.com.bytedns.net
@@ -26155,7 +26125,6 @@ plmn5.com
 plnshao.xyz
 plof69.com
 plt.data.pplive.com
-plugin-sync-upgrade-juui.hismarttv.com
 plus.google.com
 plusjrmallstatic.cdn.bcebos.com
 pluto.sina.cn
@@ -26266,17 +26235,21 @@ prc.rjje4.com
 prcappzone.intel.com
 prd.jwpltx.com
 prdohgp.cn
+pre-aaid.umeng.com
 pre-app.dewu.com
 pre-app.soulapp-inc.cn
 pre-cache.video.iqiyi.com
 pre-m.dewu.com
+pre-msg.umengcloud.com
 pre-sdk-config.alibaba-inc.com
+pre-ucc.umeng.com
 pre.api.tw06.xlmc.sandai.net
 pre.ra.icast.cn
 prebid.adnxs.com
 predic.io
 prelandappslab.com
 prerollads.ign.com
+preulogs.umeng.com
 prewxacode.wxqcloud.qq.com.cn
 priceinfo.comuv.com
 printstation8.com
@@ -26330,6 +26303,7 @@ ps.3fenge.com
 ps.browser.qq.com
 psb.lenovomm.com
 psfq.gou.sogou.com
+pslog.umeng.com
 psma02.com
 pstatp.com/growth/fe_sdk/bannersdk
 pstatp.com/toutiao/push.js
@@ -27165,6 +27139,7 @@ rvyjbwr.cn
 rvzlobj.cn
 rwjfs.com
 rwq.youle55.com
+rx.ad.haolints.com
 rxing.rxyoo.net
 rxlidz.ink
 rxwan.com
@@ -27539,7 +27514,9 @@ sdkclick.com
 sdkclick.mobile.sina.cn
 sdkconf.adbiding.com
 sdkconf.avlyun.com
+sdkconfig.ad.india.xiaomi.com
 sdkconfig.ad.intl.xiaomi.com
+sdkconfig.ad.rus.xiaomi.com
 sdkconfig.ad.xiaomi.com
 sdkconfig.ad.xiaomi.com.mshome.net
 sdkconfig.play.aiseet.atianqi.com
@@ -28162,6 +28139,7 @@ ssp.kxly360.com
 ssp.maplehaze.cn
 ssp.pro.cn
 ssp.qq.com
+ssp.soulapp.cn
 ssp.tadseeker.com
 ssp.tencentmusic.com
 ssp.thescenseproject.com
@@ -28949,6 +28927,7 @@ tob-tracker.yximgs.com
 tobapplog.ctobsnssdk.com
 tobapplog.tobsnssdk.com
 tobapplog.volceapplog.com
+toblog-alink.ctobsnssdk.com
 toblog.ctobsnssdk.com
 toblog.snssdk.com
 toblog.tobsnssdk.com
@@ -29032,6 +29011,7 @@ track.lc.quark.cn
 track.mailerlite.com
 track.mailgun.org
 track.ranfenghd.com
+track.sigmob.cn
 track.sohu.com
 track.tiara.daum.net
 track.tiara.kakao.com
@@ -29105,6 +29085,7 @@ trqhf.xyz
 trrs-adp.2345.com
 trslw.cn
 trustedcpmrevenue.com
+truth.qchannel03.cn
 truthfulsensor.com
 truxalsl.com
 trwba.com
@@ -29514,6 +29495,7 @@ unitacs.m.taobao.com
 unitelogreport.reader.qq.com
 unityads.unity3d.com
 unityads.unitychina.cn
+universe.ad.live
 unjld.com
 unjs.jfcdns.com
 unjs.jingyanben.com
@@ -29552,9 +29534,6 @@ updatepush.appstore.vivo.com.cn
 updates-http.cdn-apple.com
 updates-s3.binaryage.com
 upgrade-adservice.hismarttv.com
-upgrade-backup.hismarttv.com
-upgrade-juui.hismarttv.com
-upgrade-launcher.hismarttv.com
 upgrade-update.hismarttv.com
 upgrade.xl9.xunlei.com
 uphzxdv.cn
@@ -29765,7 +29744,6 @@ v6-data.video.dns.iqiyi.com
 v6-devs-data.dutils.com
 v6-gdvod.kwaicdn.com
 v6-novelapp-nxyd.fqnovelvod.com
-v6-novelapp.fqnovelvod.com
 v66-ad.ndcjl.com
 v66v66.com
 v6awsnf8ejjjsefh.sjucaie2.top
