@@ -1,7 +1,7 @@
-# Version: 2026-12-20 22:41:35
+# Version: 2026-12-21 07:43:55
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 31822
+# Total domains: 31852
 
 0.0.0.0	!
 0.0.0.0	!
@@ -10449,6 +10449,7 @@
 0.0.0.0	22222jsc.com
 0.0.0.0	222627.com
 0.0.0.0	2235c106d6484fb30gcc.fokm37.cn
+0.0.0.0	2265.com
 0.0.0.0	226910mg.obj23q.com
 0.0.0.0	22c.in
 0.0.0.0	22cdocker402.com
@@ -15714,6 +15715,7 @@
 0.0.0.0	adutp.com
 0.0.0.0	aduu.cn
 0.0.0.0	adv-api.shenshiads.com
+0.0.0.0	adv-deepseek.com.cn
 0.0.0.0	adv-sv-show.focus.cn
 0.0.0.0	adv-sv-stat.focus.cn
 0.0.0.0	adv.api.mucfc.com
@@ -17041,6 +17043,7 @@
 0.0.0.0	beap-bc.yahoo.com
 0.0.0.0	beap.adss.yahoo.com
 0.0.0.0	beap.gemini.yahoo.com
+0.0.0.0	bear20.com
 0.0.0.0	beatricecathy.com
 0.0.0.0	beatricenba.com
 0.0.0.0	bebelait.com
@@ -18823,6 +18826,7 @@
 0.0.0.0	dbnsd2viud.xyz
 0.0.0.0	dbnwlp.xyz
 0.0.0.0	dbregistration.cuteftp.com
+0.0.0.0	dbrg.tianjimedia.com
 0.0.0.0	dbwmjj.com
 0.0.0.0	dbxok6uo.icu
 0.0.0.0	dc.cp21.ott.cibntv.net
@@ -18884,7 +18888,14 @@
 0.0.0.0	deals.ledgertranscript.com
 0.0.0.0	debugreport.mobiledissector.com
 0.0.0.0	dedcrfvdj.xyz
+0.0.0.0	deepersk.com.cn
 0.0.0.0	deeplink.umeng.com
+0.0.0.0	deepseek-ai-n785io6.gamma.site
+0.0.0.0	deepseek-hh.com.cn
+0.0.0.0	deepseek-nw.com
+0.0.0.0	deepseekdc.net
+0.0.0.0	deepseekj.com.cn
+0.0.0.0	deepseekmo.com.cn
 0.0.0.0	deeterno.cn
 0.0.0.0	default.cn.sz.wagbridge.ad.alibabacorp.com
 0.0.0.0	default.cn.sz.wagbridge.ad.alibabacorp.com.gds.alibabadns.com
@@ -19277,6 +19288,7 @@
 0.0.0.0	downloadxml.changhong.upgrade2.huan.tv
 0.0.0.0	downmini.kugou.com
 0.0.0.0	downmobile.kugou.com
+0.0.0.0	downza.cn
 0.0.0.0	dp.559.cc
 0.0.0.0	dp.im.weibo.cn
 0.0.0.0	dp3.qq.com
@@ -19905,6 +19917,7 @@
 0.0.0.0	ercnrxa.cn
 0.0.0.0	erdoscs.com
 0.0.0.0	erebor.douban.com
+0.0.0.0	erfdiasl.com
 0.0.0.0	erfskhnpter.xyz
 0.0.0.0	ergodicitytech.com
 0.0.0.0	erjiyouhuiquan.com
@@ -20180,6 +20193,7 @@
 0.0.0.0	fen.dkdlsj.com
 0.0.0.0	fendou888.top
 0.0.0.0	fengbuy.com
+0.0.0.0	fengcv.cn
 0.0.0.0	fenggejiaju.com
 0.0.0.0	fengyukun03.cn
 0.0.0.0	fenqihome.com
@@ -21185,6 +21199,7 @@
 0.0.0.0	help.baotangwang.cn
 0.0.0.0	help.jr.mi.com
 0.0.0.0	help.yunaq.com
+0.0.0.0	hen360.com
 0.0.0.0	henanpenqitu.com
 0.0.0.0	henanqiuzhige.com
 0.0.0.0	herrrv.com
@@ -22161,6 +22176,7 @@
 0.0.0.0	isdfbvkvsc.xyz
 0.0.0.0	isecure.vivo.com.cn
 0.0.0.0	isee.weishi.qq.com
+0.0.0.0	ishaohuang.com
 0.0.0.0	ishop789.com
 0.0.0.0	ishowbg.com
 0.0.0.0	isine88.com
@@ -24242,6 +24258,7 @@
 0.0.0.0	mairuan.net
 0.0.0.0	mairuanwang.com
 0.0.0.0	maisoncherry.com
+0.0.0.0	maiyadi.com
 0.0.0.0	makeding.com
 0.0.0.0	malacca.inveno.com
 0.0.0.0	maljxp.cn
@@ -26676,6 +26693,7 @@
 0.0.0.0	qucncfo.cn
 0.0.0.0	qucvedv.cn
 0.0.0.0	qudajie.com
+0.0.0.0	qudonggou.com
 0.0.0.0	queene.cn
 0.0.0.0	query.dcdn.baidu.com
 0.0.0.0	questionmarket.com
@@ -27596,6 +27614,7 @@
 0.0.0.0	sell1.etlong.com
 0.0.0.0	selornews.com
 0.0.0.0	sendgrid.net
+0.0.0.0	sengfeng.cn
 0.0.0.0	sensifyfugged.com
 0.0.0.0	sensors-log.dongqiudi.com
 0.0.0.0	sensorsdata.cmcc-cs.cn
@@ -28337,6 +28356,7 @@
 0.0.0.0	sub.topber.com
 0.0.0.0	subscribe.vivo.com.cn
 0.0.0.0	subswin.com
+0.0.0.0	sucaibar.com
 0.0.0.0	success.ctobsnssdk.com
 0.0.0.0	sucodb.com
 0.0.0.0	sudugu.com/config/tj.js
@@ -28662,6 +28682,9 @@
 0.0.0.0	tbjfw.com
 0.0.0.0	tbl258ym4.cc
 0.0.0.0	tbm.snssdk.com
+0.0.0.0	tbtool-tx.com.cn
+0.0.0.0	tbtool.ijinshan.com
+0.0.0.0	tbtools.net
 0.0.0.0	tc.51la.net
 0.0.0.0	tc.ci123.com
 0.0.0.0	tc600.com
@@ -29107,6 +29130,7 @@
 0.0.0.0	tsjdgzm.m.3dllc.cc
 0.0.0.0	tskdfjksldk.sdhsgcj.com
 0.0.0.0	tslbahi.top
+0.0.0.0	tslcyh.cn
 0.0.0.0	tslianm.com
 0.0.0.0	tsrc8.com
 0.0.0.0	tsvrv.com
@@ -29145,6 +29169,10 @@
 0.0.0.0	tu2.jinpaigz.com
 0.0.0.0	tuadong.com
 0.0.0.0	tuanxue360.net
+0.0.0.0	tubaapp.cn
+0.0.0.0	tubagongju.cn
+0.0.0.0	tubatool.qingmo.net
+0.0.0.0	tubatoolbox.cn
 0.0.0.0	tuhzjrr.cn
 0.0.0.0	tui.gtimg.com
 0.0.0.0	tui.weibo.com
@@ -30528,6 +30556,7 @@
 0.0.0.0	wxunz.275976.coupons
 0.0.0.0	wxwm1.ikuailian.com
 0.0.0.0	wxwm2.ikuailian.com
+0.0.0.0	wxxzwy.cn
 0.0.0.0	wy.ce22d.cn
 0.0.0.0	wyd628.pevdwb.cn
 0.0.0.0	wyhzzy.com
@@ -31747,6 +31776,7 @@
 0.0.0.0	zucow.com
 0.0.0.0	zuiceshi.net
 0.0.0.0	zuimeitianqi.inveno.com
+0.0.0.0	zuitie.cn
 0.0.0.0	zuixinyiqi.com
 0.0.0.0	zukddms.cn
 0.0.0.0	zunmi.cn
