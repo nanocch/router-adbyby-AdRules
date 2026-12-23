@@ -1,4 +1,4 @@
-# Version: 2026-12-23 08:35:33
+# Version: 2026-12-23 23:53:42
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
 # Total domains: 31852
