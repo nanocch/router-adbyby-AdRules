@@ -1,4 +1,4 @@
-# Version: 2026-12-24 23:47:18
+# Version: 2026-12-25 08:25:37
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
 # Total domains: 31852
@@ -12685,6 +12685,7 @@
 0.0.0.0	@@||js.img.10010.com
 0.0.0.0	@@||js.t.sinajs.cn
 0.0.0.0	@@||js.tv.itc.cn
+0.0.0.0	@@||jsapi.qq.com
 0.0.0.0	@@||jspassport.ssl.qhimg.com
 0.0.0.0	@@||jstatic.3.cn
 0.0.0.0	@@||juejin.cn
@@ -22689,7 +22690,6 @@
 0.0.0.0	js9318.bllzgqbyp.com
 0.0.0.0	jsadt.com
 0.0.0.0	jsapi.html5.qq.com
-0.0.0.0	jsapi.qq.com
 0.0.0.0	jsb.qianzhan.com
 0.0.0.0	jsb.zijieapi.com
 0.0.0.0	jsc.adskeeper.co.uk
