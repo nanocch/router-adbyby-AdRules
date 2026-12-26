@@ -1,8 +1,8 @@
 ! ==============================================
 ! Homepage: https://github.com/qq5460168/AD886
-! Last Updated: 2026-12-26 12:38:04（北京时间）
+! Last Updated: 2026-12-27 01:18:57（北京时间）
 ! Title: 酷安广告规则
-! Total count: 31931
+! Total count: 31936
 ! by: 酷安@那个谁520
 ! 📋 规则来源：5460
 ! 📋 规则来源：AdRules DNS Filter
@@ -15000,6 +15000,7 @@ ad.mnt123.com
 ad.mobile.youku.com
 ad.molitv.cn
 ad.naver.com
+ad.nbxskeji.com
 ad.netowl.jp
 ad.newegg.com
 ad.obuy.tw
@@ -27467,6 +27468,7 @@ sdk-ab-config-cdn.yunxish.com
 sdk-ab-config.aiclk.com
 sdk-ab-config.qquanquan.com
 sdk-ab-config.yunxish.com
+sdk-adx.shanghailingye.cn
 sdk-api.beizi.biz
 sdk-cache.video.ptqy.gitv.tv
 sdk-config.tanx.com
@@ -27536,6 +27538,7 @@ sdkconfig.play.aiseet.atianqi.com
 sdkconfig.video.qq.com
 sdkdfjksl.com
 sdkdm.com
+sdkg.fancyapi.com
 sdklnlsknvcks.com
 sdklog.adintl.cn
 sdklog.cmgame.com
@@ -28254,6 +28257,7 @@ static.criteo.net
 static.dns.qiyipic.iqiyi.com
 static.doubleclick.net
 static.duoshuo.com
+static.fancyapi.com
 static.g.iqiyi.com
 static.g.ppstream.com
 static.g.pptv.com
@@ -29128,6 +29132,7 @@ tslbahi.top
 tslcyh.cn
 tslianm.com
 tsrc8.com
+tstatic.66mobi.com
 tsvrv.com
 tsyndicate.com
 tsyouto.cn
