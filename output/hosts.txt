@@ -1,7 +1,7 @@
-# Version: 2026-12-29 03:16:19
+# Version: 2026-12-29 11:04:34
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 32732
+# Total domains: 32745
 
 0.0.0.0	!
 0.0.0.0	!
@@ -16238,6 +16238,7 @@
 0.0.0.0	analytics.snssdk.com
 0.0.0.0	analytics.tiktok.com
 0.0.0.0	analytics.twitter.com
+0.0.0.0	analytics.us.tiktok.com
 0.0.0.0	analytics.usecalcpro.com
 0.0.0.0	analytics.woozooo.com
 0.0.0.0	analytics.yahoo.com
@@ -17485,6 +17486,7 @@
 0.0.0.0	brandadsstatic.vivo.com.cn
 0.0.0.0	brandlog.vivo.com.cn
 0.0.0.0	brandshow.58.com
+0.0.0.0	brandvideo.biz.weibo.com
 0.0.0.0	brcache.madthumbs.com
 0.0.0.0	breenomeet.cc
 0.0.0.0	breeze.olclient.baofeng.com
@@ -18168,6 +18170,7 @@
 0.0.0.0	cheda10.icu
 0.0.0.0	cheda7.icu
 0.0.0.0	cheh9k4t.com
+0.0.0.0	cheka.biz.weibo.com
 0.0.0.0	chemdraw.com
 0.0.0.0	chemdraw.com.cn
 0.0.0.0	chemist68.top
@@ -20335,6 +20338,7 @@
 0.0.0.0	ewfsef.com
 0.0.0.0	ewrwf.com
 0.0.0.0	ewtyewj.com
+0.0.0.0	ex.m.jd.com
 0.0.0.0	ex.mobmore.com
 0.0.0.0	ex.puata.info
 0.0.0.0	ex.qq.com
@@ -26872,6 +26876,8 @@
 0.0.0.0	prebid.adnxs.com
 0.0.0.0	predic.io
 0.0.0.0	prelandappslab.com
+0.0.0.0	preload-click.uve.weibo.com
+0.0.0.0	preload-impression.uve.weibo.com
 0.0.0.0	prerollads.ign.com
 0.0.0.0	preulogs.umeng.com
 0.0.0.0	prewxacode.wxqcloud.qq.com.cn
@@ -28206,6 +28212,7 @@
 0.0.0.0	sdk.verification.jiguang.cn
 0.0.0.0	sdk.zhangyuyidong.cn
 0.0.0.0	sdk2xr232.top
+0.0.0.0	sdkaction.biz.weibo.com
 0.0.0.0	sdkapi.cloooud.com
 0.0.0.0	sdkapi.richmob.cn
 0.0.0.0	sdkapiv2.bizport.cn
@@ -28213,8 +28220,10 @@
 0.0.0.0	sdkapp.uve.weibo.com
 0.0.0.0	sdkauth.hpplay.cn
 0.0.0.0	sdkcfg.adintl.cn
+0.0.0.0	sdkclick.biz.weibo.com
 0.0.0.0	sdkclick.com
 0.0.0.0	sdkclick.mobile.sina.cn
+0.0.0.0	sdkclick.uve.weibo.com
 0.0.0.0	sdkconf.adbiding.com
 0.0.0.0	sdkconf.avlyun.com
 0.0.0.0	sdkconfig.ad.india.xiaomi.com
@@ -28236,6 +28245,7 @@
 0.0.0.0	sdklog.uu.cc
 0.0.0.0	sdklog.zhangyuyidong.cn
 0.0.0.0	sdkm.w.inmobi.cn
+0.0.0.0	sdkmonitor.biz.weibo.com
 0.0.0.0	sdkoptedge.chinanetcenter.com
 0.0.0.0	sdkpay.uu.cc
 0.0.0.0	sdkreport.e.qq.com
@@ -28295,6 +28305,7 @@
 0.0.0.0	security.browser.miui.com
 0.0.0.0	security.snssdk.com
 0.0.0.0	securitymobile.club
+0.0.0.0	seeds-sina.xycdn.com
 0.0.0.0	seen.h01ce.cn
 0.0.0.0	seen.hgo7r.cn
 0.0.0.0	seewhy.com
@@ -28397,6 +28408,7 @@
 0.0.0.0	sgtm.nauticpro.dk
 0.0.0.0	sgvip.chinahdcm.com
 0.0.0.0	sh-qiruizx.com
+0.0.0.0	sh.jd.com
 0.0.0.0	sh.qihoo.com
 0.0.0.0	sh.shuqw.com
 0.0.0.0	sh996.dftoutiao.com
@@ -30851,6 +30863,7 @@
 0.0.0.0	vres.kkys7.com
 0.0.0.0	vrlvnz.xyz
 0.0.0.0	vrr.name
+0.0.0.0	vs.biz.weibo.com
 0.0.0.0	vs.funshion.com
 0.0.0.0	vs1.szcu.u3.ucweb.com
 0.0.0.0	vs19.gzcu.u3.ucweb.com
