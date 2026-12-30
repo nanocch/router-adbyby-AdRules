@@ -1,7 +1,7 @@
-# Version: 2026-12-30 09:25:09
+# Version: 2026-12-31 00:19:35
 # Source: https://github.com/qq5460168/666
 # Homepage: https://github.com/nanocch/router-adbyby-AdRules
-# Total domains: 32745
+# Total domains: 32746
 
 0.0.0.0	!
 0.0.0.0	!
@@ -21107,6 +21107,7 @@
 0.0.0.0	ghland.site
 0.0.0.0	ghsnhjk.cn
 0.0.0.0	ght2bvin1.com
+0.0.0.0	ghxi.com##DIV[style='padding:
 0.0.0.0	gi.gepush.com
 0.0.0.0	gi.getui.net
 0.0.0.0	gi.xi.gxabj.com
