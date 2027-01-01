@@ -1,8 +1,8 @@
 ! ==============================================
 ! Homepage: https://github.com/qq5460168/AD886
-! Last Updated: 2027-01-01 03:30:44（北京时间）
+! Last Updated: 2027-01-01 18:22:58（北京时间）
 ! Title: 酷安广告规则
-! Total count: 32846
+! Total count: 31593
 ! by: 酷安@那个谁520
 ! 📋 规则来源：5460
 ! 📋 规则来源：AdRules DNS Filter
@@ -298,7 +298,6 @@
 *vmind.qqvideo.tc.qq.com
 *yydstxt*/js/cdn.js
 -normal-lq.zijieapi.com
-.com:30009/*t*$third-party
 /(
 /js/0x1a2b3c4d.js
 0.0.0.0 *-inapps.appsflyersdk.com
@@ -1988,7 +1987,6 @@
 0.0.0.0 download.sd.baidu.com
 0.0.0.0 download.sdk.mob.com
 0.0.0.0 download.sharesdk.mob.com
-0.0.0.0 download.shuzilm.cn
 0.0.0.0 download.sj.qq.com
 0.0.0.0 download.wan.sohu.com
 0.0.0.0 download1.vzuu.com
@@ -2595,7 +2593,6 @@
 0.0.0.0 imgad0.pcbaby.com.cn
 0.0.0.0 imgad0.pconline.com.cn
 0.0.0.0 imgadpai.thepaper.cn
-0.0.0.0 imgdspcdn.umeng.com
 0.0.0.0 imgx.mediav.com
 0.0.0.0 imp-cdp.yoyi.com.cn
 0.0.0.0 imp-toutiao-data.37.com.cn
@@ -2766,7 +2763,6 @@
 0.0.0.0 lc.map.baidu.com
 0.0.0.0 lcsdk.3g.qq.com
 0.0.0.0 leads.baidu.com
-0.0.0.0 league1.maoyuncloud.cn
 0.0.0.0 learn.appsflyer.com
 0.0.0.0 learn.chaoxing.com
 0.0.0.0 letv.ipdx.cn.miaozhen.com
@@ -5166,7 +5162,6 @@
 0x2jt61f3l.com
 0xxd.com
 0yq00i.cn
-1![个人收集 2.0]
 1.1010pic.com
 1.11130.com.cn
 1.201980.com
@@ -6943,15 +6938,9 @@
 127.0.0.1 display.wting.info
 127.0.0.1 displayads-formats.googleusercontent.com
 127.0.0.1 dizhensubao.getui.com
-127.0.0.1 dk-open-phone.getui.com
 127.0.0.1 dl-vip.bav.baidu.com
 127.0.0.1 dl-vip.pcfaster.baidu.co.th
-127.0.0.1 dl.client.baidu.com
-127.0.0.1 dl.g.youku.com
 127.0.0.1 dl2.bav.baidu.com
-127.0.0.1 dload.qd.qingting.fm
-127.0.0.1 dlop.im.jiguang.cn
-127.0.0.1 dlsw.br.baidu.com
 127.0.0.1 dm-hl.toutiao.com
 127.0.0.1 dm-lq.toutiao.com
 127.0.0.1 dm.bytedance.com
@@ -6962,7 +6951,6 @@
 127.0.0.1 dmapp.youku.com
 127.0.0.1 dmp-api.aiclk.com
 127.0.0.1 dmp-data.vip.com
-127.0.0.1 dmp.getui.com
 127.0.0.1 dmugc-cn.domobcdn.com
 127.0.0.1 dn.oneway.mobi
 127.0.0.1 dnms.getui.com
@@ -6978,7 +6966,6 @@
 127.0.0.1 doc.cnzz.com
 127.0.0.1 doc.sigmob.com
 127.0.0.1 doc.tingyun.com
-127.0.0.1 docerad.wps.cn
 127.0.0.1 docs.getui.com
 127.0.0.1 docs.jiguang.cn
 127.0.0.1 docs.jpush.cn
@@ -6986,8 +6973,6 @@
 127.0.0.1 doh.dns.apple.com
 127.0.0.1 doh.iqiyi.com
 127.0.0.1 doh.ptqy.gitv.tv
-127.0.0.1 dol.deliver.ifeng.com
-127.0.0.1 dolphin.deliver.ifeng.com
 127.0.0.1 domob.cn
 127.0.0.1 domob.com.cn
 127.0.0.1 dop.openapi.umeng.com
@@ -6998,17 +6983,14 @@
 127.0.0.1 douyu.grey.voiceads.cn
 127.0.0.1 down.apps.sina.cn
 127.0.0.1 down.lltskb.com  #路路通_更新
-127.0.0.1 downdload.shuzilm.cn
 127.0.0.1 download.cnzz.com
 127.0.0.1 download.sd.baidu.com
 127.0.0.1 download.sdk.mob.com
 127.0.0.1 download.sharesdk.mob.com
-127.0.0.1 download.shuzilm.cn
 127.0.0.1 download.sj.qq.com
 127.0.0.1 download.wan.sohu.com
 127.0.0.1 downmobile.kugou.com
 127.0.0.1 dp3.play.aiseet.atianqi.com
-127.0.0.1 dplus.umeng.com
 127.0.0.1 dsp-ad.yy.com
 127.0.0.1 dsp-cookie.adfarm1.adition.com
 127.0.0.1 dsp-creative.ubixioe.com
@@ -7024,7 +7006,6 @@
 127.0.0.1 dsp.tuia.cn  #推啊
 127.0.0.1 dsp.youdao.com
 127.0.0.1 dspbeacons.ihasdsp.inmobi.com
-127.0.0.1 dspcm.brand.sogou.com
 127.0.0.1 dsplog-adnet.vivo.com.cn
 127.0.0.1 dspsdk.pinduoduo.com
 127.0.0.1 dspserver.ad.cmvideo.cn
@@ -7034,74 +7015,54 @@
 127.0.0.1 dup.baidustatic.com
 127.0.0.1 dutils.com
 127.0.0.1 dvb.pandora.xiaomi.com
-127.0.0.1 dvx-android.domob.cn
 127.0.0.1 dw-reader.meizu.com
-127.0.0.1 dwtrack.qidian.com
 127.0.0.1 dxld.shuzilm.cn
 127.0.0.1 dxp.baidu.com
 127.0.0.1 dynamicad.kfc.com.cn  #肯德基
 127.0.0.1 dz.mmstat.com
-127.0.0.1 dzl.baidu.com
 127.0.0.1 e-ad-monitor.huya.com
-127.0.0.1 e-ltvp.inmobi.com
 127.0.0.1 e-p4p.163.com
 127.0.0.1 e-u1.ubixioe.com
 127.0.0.1 e.ad.xiaomi.com
-127.0.0.1 e.ads.cn.miaozhen.com
-127.0.0.1 e.changyan.sohu.com
 127.0.0.1 e.cn.miaozhen.com
 127.0.0.1 e.domob.cn
 127.0.0.1 e.domob.com.cn
-127.0.0.1 e.hpg.cn.miaozhen.com
 127.0.0.1 e.oceanengine.com
 127.0.0.1 e.qq.com
 127.0.0.1 e.tf.360.cn
-127.0.0.1 easou.irs01.com
 127.0.0.1 easytomessage.com
 127.0.0.1 eb2.3lift.com
-127.0.0.1 ebook-res.meizu.com
 127.0.0.1 ebook.res.meizu.com
 127.0.0.1 ec.oceanengine.com
-127.0.0.1 ecidcwc.mps.gov.cn
-127.0.0.1 ecidewc.mps.gov.cn
 127.0.0.1 eclick.baidu.com
 127.0.0.1 ecma.bdimg.com
 127.0.0.1 ecmb.bdimg.com
 127.0.0.1 eco.taobao.com
 127.0.0.1 ecom.pangolin-sdk-toutiao.com
 127.0.0.1 edu-ad-test-cdn.cdn.bcebos.com
-127.0.0.1 edu.school.oceanengine.com
-127.0.0.1 education.data.cnzz.com
 127.0.0.1 ef-dongfeng.tanx.com
 127.0.0.1 effect.snssdk.com
 127.0.0.1 ei.cnzz.com
 127.0.0.1 eiv.baidu.com
 127.0.0.1 elads.kocpc.com.tw
-127.0.0.1 elc-dforce.miaozhen.com
 127.0.0.1 elemecdn.com
 127.0.0.1 email.appsflyer.com
 127.0.0.1 emarketing.sina.com.cn
 127.0.0.1 emdcadvertise-global.eastmoney.com
 127.0.0.1 emdcadvertise.eastmoney.com
-127.0.0.1 emoticon.cnzz.com
 127.0.0.1 emoticon.sns.iqiyi.com
-127.0.0.1 ems.cp31.ott.cibntv.net
 127.0.0.1 encounter.bz.mgtv.com
 127.0.0.1 enduser.adsrvr.org
-127.0.0.1 engine.data.cnzz.com
 127.0.0.1 entry.baidu.com
 127.0.0.1 entry.ubixioe.com
 127.0.0.1 epai.cn.miaozhen.com
-127.0.0.1 epi.exc.mob.com
 127.0.0.1 erebor.douban.com
 127.0.0.1 errc.flysleep.cn
 127.0.0.1 errc.zztfly.com
-127.0.0.1 errrloh.umeng.com
 127.0.0.1 ers.baidu.com
 127.0.0.1 es-res.flyme.cn
 127.0.0.1 et-eus.w.inmobi.com
 127.0.0.1 et.tanx.com
-127.0.0.1 et.w.inmobi.cn
 127.0.0.1 et.w.inmobi.com
 127.0.0.1 ether-pack.pangolin-sdk-toutiao.com
 127.0.0.1 etl-xlmc-ssl.sandai.net
@@ -7459,15 +7420,12 @@
 127.0.0.1 huatuo.qq.com  #华佗诊断
 127.0.0.1 hub5pn.wap.sandai.net
 127.0.0.1 hub5u.wap.sandai.net
-127.0.0.1 hudong.pl.youku.com
 127.0.0.1 huichuan-mc.sm.cn
 127.0.0.1 huichuan.sm.cn
 127.0.0.1 huid.ad.360.cn
 127.0.0.1 hunantv-dtv.m.cn.miaozhen.com
 127.0.0.1 hunantv-mipdx.cn.miaozhen.com
 127.0.0.1 hunantv.m.cn.miaozhen.com
-127.0.0.1 huodong.pl.youku.com
-127.0.0.1 huodong.vip.youku.com
 127.0.0.1 huq-query-loggers-california-3cec807da3e9dc0d.elb.us-west-1.amazonaws.com
 127.0.0.1 huq-query-loggers-europe-west1-32ef7f4bbf54ce27.elb.eu-west-1.amazonaws.com
 127.0.0.1 huyitool.jidiandian.cn
@@ -7475,8 +7433,6 @@
 127.0.0.1 hwapi.jpush.cn
 127.0.0.1 hybird.mtgglobals.com
 127.0.0.1 hydra.alibaba.com
-127.0.0.1 hz.youku.com
-127.0.0.1 hzgt2.getui.com
 127.0.0.1 hzs1.cnzz.com
 127.0.0.1 hzs10.cnzz.com
 127.0.0.1 hzs11.cnzz.com
@@ -7509,14 +7465,12 @@
 127.0.0.1 i-shadow2.ke.com
 127.0.0.1 i.adyounger.com
 127.0.0.1 i.gdt.qq.com
-127.0.0.1 i.gm.mob.com
 127.0.0.1 i.go.sohu.com
 127.0.0.1 i.gridsumdissector.com
 127.0.0.1 i.isnssdk.com
 127.0.0.1 i.qchannel03.cn
 127.0.0.1 i.snssdk.com
 127.0.0.1 i.umeng.com
-127.0.0.1 i.w.inmobi.cn
 127.0.0.1 i.w.inmobi.com
 127.0.0.1 i16-tb.isnssdk.com
 127.0.0.1 iab-imp-gateway.supersonicads.com
@@ -7539,17 +7493,14 @@
 127.0.0.1 ichannel.snssdk.com.bytedns.net
 127.0.0.1 icon.cnzz.com
 127.0.0.1 iconpark.oceanengine.com
-127.0.0.1 icosa.coloros.com  #据说是Realme应用增强服务_安装软件后上传包名
 127.0.0.1 id.aaa.mob.com
 127.0.0.1 idaa.shuzilm.cn
-127.0.0.1 idauth.xdrig.com
 127.0.0.1 identify.verify.mob.com
 127.0.0.1 idfa2.shuzilm.cn
 127.0.0.1 idm-su.baidu.com
 127.0.0.1 idm.bce.baidu.com
 127.0.0.1 ido.gepush.com
 127.0.0.1 ido.getui.net
-127.0.0.1 idp.voiceads.cn
 127.0.0.1 idx.m.hub.sandai.net
 127.0.0.1 iert.shuzilm.cn
 127.0.0.1 iface.iqiyi.com
@@ -7575,7 +7526,6 @@
 127.0.0.1 image.zzd.sm.cn
 127.0.0.1 image2.ljcdn.com
 127.0.0.1 imageads.codoon.com  #咕咚(运动)
-127.0.0.1 imageplus.baidu.com
 127.0.0.1 images-dl.taboola.com
 127.0.0.1 images.pinduoduo.com
 127.0.0.1 images.sohu.com
@@ -7586,8 +7536,6 @@
 127.0.0.1 img-w.kuaishou.com
 127.0.0.1 img-x.jd.com
 127.0.0.1 img-ys011.didistatic.com
-127.0.0.1 img.360buyimg.com
-127.0.0.1 img.ad.zhangyue.com
 127.0.0.1 img.adbox.sina.com.cn
 127.0.0.1 img.admobile.top  #叮嗒出行
 127.0.0.1 img.adprod.cn
@@ -7597,31 +7545,24 @@
 127.0.0.1 img.applovin.com
 127.0.0.1 img.da.mgtv.com
 127.0.0.1 img.jiguang.cn
-127.0.0.1 img.taotaosou.cn
 127.0.0.1 img.toponad.com
-127.0.0.1 img.wan.sogou.com
 127.0.0.1 img.xgo.com.cn
 127.0.0.1 img01.51y5.net  #右下角贴图
-127.0.0.1 img01.taotaosou.cn
 127.0.0.1 img1.126.net
 127.0.0.1 img1.360buyimg.com
 127.0.0.1 img1.g.pptv.com
-127.0.0.1 img2.126.net
 127.0.0.1 img2.360buyimg.com
 127.0.0.1 img2.g.pptv.com
-127.0.0.1 img3.360buyimg.com
 127.0.0.1 img3.g.pptv.com
 127.0.0.1 img62.ddimg.cn
 127.0.0.1 imgad0.pcauto.com.cn
 127.0.0.1 imgad0.pcbaby.com.cn
 127.0.0.1 imgad0.pconline.com.cn
-127.0.0.1 imgdspcdn.umeng.com
 127.0.0.1 imgx.mediav.com
 127.0.0.1 imp-cdp.yoyi.com.cn
 127.0.0.1 imp-toutiao-data.37.com.cn
 127.0.0.1 imp.ad.xelements.cn
 127.0.0.1 imp.go.sohu.com
-127.0.0.1 imp.optaim.com
 127.0.0.1 imp.voiceads.cn
 127.0.0.1 imp.yoyi.com.cn
 127.0.0.1 impression.appsflyer.com
@@ -7631,9 +7572,7 @@
 127.0.0.1 in.appcenter.ms  #好像是一些APP的更新，据说还和隐私有关。
 127.0.0.1 inapps.appsflyer.com
 127.0.0.1 inapps.appsflyersdk.com
-127.0.0.1 inc2.igexin.com
 127.0.0.1 incoming-data-sense360.s3.amazonaws.com
-127.0.0.1 index.umeng.com
 127.0.0.1 info.gdt.qq.com
 127.0.0.1 info.mediav.com
 127.0.0.1 info.umeng.com
@@ -7642,22 +7581,15 @@
 127.0.0.1 ini.update.360safe.com
 127.0.0.1 init.sms.mob.com
 127.0.0.1 init.supersonicads.com
-127.0.0.1 inner-million-api.aiclk.com
 127.0.0.1 inner.baihemob.com
 127.0.0.1 inside.baidu.com
 127.0.0.1 insight.ucweb.com
 127.0.0.1 insights.samsung.com
 127.0.0.1 install.kugou.com
-127.0.0.1 install2.kugou.com
 127.0.0.1 installer-drcn.hispace.hihonorcloud.com
-127.0.0.1 inte.sogou.com
 127.0.0.1 intellicc.bcs.cmbchina.com #(招行)掌上生活弹窗广告，开屏去不掉，误杀大量图片
 127.0.0.1 interest.mix.sina.com.cn
 127.0.0.1 internal-amis-res.cdn.bcebos.com
-127.0.0.1 intl.mtp.umeng.com
-127.0.0.1 intl.wapa.taobao.com
-127.0.0.1 intl.waptest.taobao.com
-127.0.0.1 iop.getui.com
 127.0.0.1 ip.shuzilm.cn
 127.0.0.1 ipi.shuzilm.cn
 127.0.0.1 ipm.atm.cp31.ott.cibntv.net
@@ -7667,26 +7599,19 @@
 127.0.0.1 ipv4.shuzilm.cn
 127.0.0.1 ipv6.kg.qq.com
 127.0.0.1 ipv6.shuzilm.cn
-127.0.0.1 ipv6.umeng.com
-127.0.0.1 iqiyi-cm.cn.miaozhen.com
 127.0.0.1 iqiyi-mipdx.cn.miaozhen.com
-127.0.0.1 iqiyi-mob-1.irs01.com
-127.0.0.1 iqiyi.irs01.com
 127.0.0.1 iqiyi.m.cn.miaozhen.com
 127.0.0.1 iqiyim.adtrack.enlightent.cn
 127.0.0.1 ir-na.amazon-adsystem.com
 127.0.0.1 ir-sdk.dun.163.com
 127.0.0.1 ir.jiguang.cn
 127.0.0.1 ir.mail.163.com
-127.0.0.1 irnvf.lu.sogou.com
 127.0.0.1 irpmt.mail.163.com
 127.0.0.1 irs01.com
 127.0.0.1 is-gateway.supersonicads.com
 127.0.0.1 is-hl.snssdk.com
 127.0.0.1 is-lq.snssdk.com
 127.0.0.1 is.snssdk.com  #懂车帝首页信息流的部分图文贴点进去没网，放行吧，别的APP又会漏掉大量穿山甲广告
-127.0.0.1 ishansong.comalog.umeng.com
-127.0.0.1 isov-qa.cn.miaozhen.com
 127.0.0.1 ispl.mps.gov.cn
 127.0.0.1 isrpt-vn.gdt.qq.com
 127.0.0.1 issuecdn.baidupcs.com
@@ -7697,20 +7622,11 @@
 127.0.0.1 iudd.shuzilm.cn
 127.0.0.1 iv6.gtimg.cn  #个性字体（副作用未知）
 127.0.0.1 ixav-cse.avlyun.com
-127.0.0.1 iyes.youku.com
-127.0.0.1 j.br.baidu.com
 127.0.0.1 j.youzan.com
 127.0.0.1 janalytics.jiguang.cn
 127.0.0.1 janapi.jd.com
 127.0.0.1 jau.xdplt.com
-127.0.0.1 jchat.im.jiguang.cn
 127.0.0.1 jcm.jd.com
-127.0.0.1 jd-mail.co.uk
-127.0.0.1 jd.btmeifeng.cn
-127.0.0.1 jd.c-ptsp.com.cn
-127.0.0.1 jd.com.pesbbw.cn
-127.0.0.1 jd.jxmzyg.com
-127.0.0.1 jd.revolvermaps.com
 127.0.0.1 jd.sundxs.com
 127.0.0.1 jd.wxnmvwb.cn
 127.0.0.1 jd.zxsmxt.com
@@ -7741,23 +7657,17 @@
 127.0.0.1 jsapi.html5.qq.com
 127.0.0.1 jsapi.qq.com
 127.0.0.1 jserr.cnzz.com
-127.0.0.1 jsqmt.qq.c
-127.0.0.1 jsqmt.qq.com
 127.0.0.1 jssdk.cnzz.com
 127.0.0.1 ju.mmstat.com
 127.0.0.1 jump.admobile.top
-127.0.0.1 jupiter2.bayescom.com
-127.0.0.1 jupyter.aiclk.com
 127.0.0.1 juxiao.mediav.com
 127.0.0.1 jverification.jiguang.cn
 127.0.0.1 jwa.xdplt.com
 127.0.0.1 jzt.jd.com
-127.0.0.1 k-gtc.getui.com
 127.0.0.1 k.ssp.qq.com
 127.0.0.1 kad.gotokeep.com
 127.0.0.1 kadmimage.biz.weibo.com
 127.0.0.1 kde.qq.com  #小说的广告
-127.0.0.1 kepler-pick.jiguang.cn
 127.0.0.1 kepler.jd.com
 127.0.0.1 kgb-ifs.tanx.com
 127.0.0.1 kgmobilestat.kugou.com
@@ -7782,7 +7692,6 @@
 127.0.0.1 la-vid-events.taboola.com
 127.0.0.1 la-wf.taboola.com
 127.0.0.1 landing.domobcdn.com
-127.0.0.1 laog.umeng.com
 127.0.0.1 latam.adspecs.yahoo.com
 127.0.0.1 later-analytics-reports.s3-accelerate.amazonaws.com
 127.0.0.1 launches.appsflyer.com
@@ -7799,16 +7708,12 @@
 127.0.0.1 learn.appsflyer.com
 127.0.0.1 learn.chaoxing.com
 127.0.0.1 lemon.gameley.com
-127.0.0.1 letv-mipdx.cn.miaozhen.com
-127.0.0.1 letv.axp.admaster.com.cn
 127.0.0.1 letv.ipdx.cn.miaozhen.com
 127.0.0.1 letv.irs01.com
 127.0.0.1 lf-cdn-tos.bytescm.com
 127.0.0.1 lf-event-manager.oceanengine.com
 127.0.0.1 lf.snssdk.com
-127.0.0.1 lf1-ad-union-sdk.pglstatp-toutiao.com
 127.0.0.1 lf1-cdn-tos.bytegoofy.com
-127.0.0.1 lf1-ttcdn-tos.pstatp.com
 127.0.0.1 lf26-ad-union-sdk.pglstatp-toutiao.com
 127.0.0.1 lf26-sf-be-pack-sign.pglstatp-toutiao.com
 127.0.0.1 lf3-ad-union-sdk.pglstatp-toutiao.com
@@ -7830,11 +7735,9 @@
 127.0.0.1 lf9-common-ckv-tos.pstatp.com
 127.0.0.1 lf9-orange.byteorge.com
 127.0.0.1 lf9-sf-be-pack-sign.pglstatp-toutiao.com
-127.0.0.1 lf9-ttcdn-tos.pstatp.com
 127.0.0.1 lh3.googleadsserving.cn
 127.0.0.1 lianmengapi.snssdk.com
 127.0.0.1 link.1905.com
-127.0.0.1 live-ads.huya.com
 127.0.0.1 live-s3m.mediav.com
 127.0.0.1 livec.l.qq.com
 127.0.0.1 livem.l.qq.com
@@ -7845,8 +7748,6 @@
 127.0.0.1 lives.l.ott.video.qq.com
 127.0.0.1 lives.l.qq.com
 127.0.0.1 livew.l.qq.com
-127.0.0.1 lks.share.mob.com
-127.0.0.1 llmchat.voiceads.cn
 127.0.0.1 localhost
 127.0.0.1 lofter.httpdns.c.163.com
 127.0.0.1 log-api.oceanengine.com
@@ -7854,7 +7755,6 @@
 127.0.0.1 log-api.pangolin-sdk-toutiao.com
 127.0.0.1 log-auth.flysleep.cn
 127.0.0.1 log-auth.zztfly.com
-127.0.0.1 log-collectors-73517960.us-east-1.elb.amazonaws.com
 127.0.0.1 log-hl.snssdk.com
 127.0.0.1 log-sdk.gifshow.com
 127.0.0.1 log-tb.isnssdk.com
@@ -7862,7 +7762,6 @@
 127.0.0.1 log-verify.hiaiabc.com
 127.0.0.1 log-verify.mob.com
 127.0.0.1 log.ad.xiaomi.com
-127.0.0.1 log.avlyun.sec.intl.miui.com
 127.0.0.1 log.cs.pp.cn
 127.0.0.1 log.gds.mmstat.com
 127.0.0.1 log.isnssdk.com
@@ -7871,7 +7770,6 @@
 127.0.0.1 log.mix.sina.com.cn
 127.0.0.1 log.mmstat.com
 127.0.0.1 log.music.baidu.com
-127.0.0.1 log.qchannel01.cn
 127.0.0.1 log.qchannel03.cn
 127.0.0.1 log.sgsnssdk.com
 127.0.0.1 log.sina.cn
@@ -7879,10 +7777,8 @@
 127.0.0.1 log.snssdk.com.bytedns.net
 127.0.0.1 log.stat.kugou.com
 127.0.0.1 log.tbs.qq.com
-127.0.0.1 log.umeng.com
 127.0.0.1 log.umengcloud.com
 127.0.0.1 log.umsns.com
-127.0.0.1 log.umtrack.com
 127.0.0.1 log.web.kugou.com
 127.0.0.1 log.zijieapi.com
 127.0.0.1 log2.air.yoyi.com.cn
@@ -11258,7 +11154,6 @@
 9wushuo.com
 9xf9qkz5.com
 9xpi49.tnhkwrs.com
-://gg.*/*.js$third-party
 @@||*-cf.xvideos-cdn.com
 @@||*-misc-lf.fqnovel.com
 @@||*-novelapp.fqnovelvod.com
@@ -15588,8 +15483,6 @@ ads.pinterest.com
 ads.privacy.qq.com
 ads.pubmatic.com
 ads.raidrive.com
-ads.raidrive.com##a
-ads.raidrive.com##img
 ads.reader.yueyouxs.com
 ads.servebom.com
 ads.service.kugou.com
@@ -19359,24 +19252,15 @@ disp.titan.mgtv.com
 dispatch-api-online.vemarsdev.com
 dispatcher.upmc.uc.cn
 dispenser-rtb.sape.ru
-display-apps-ui-soak.iad.apple.com
 display-apps-ui.iad.apple.com
 display.360totalsecurity.com
 display.ad.daum.net
 display.adhudong.com
-display.digitalriver.com
-display.superbay.net
 displaycatalog.mp.microsoft.com
 disqusads.com
-distf.kankan.com
 ditiehunlian.com
-ditorialproce.biz
-diyibanzhu
 diyibanzhu*/js/cdn.js$~third-party
 diyuxa.com
-diyxjd.com
-dj09j5u.cn
-djbgfit.com
 djijrsh270.vip
 djs.baomihua.com
 djtrwjhlz.com
@@ -19385,32 +19269,19 @@ djvod.ndcimgs.com
 djx3um1my.com
 dkdlsj.com
 dkeyn.com
-dklwddl.cn
 dknindsl.com
 dl-vip.bav.baidu.com
 dl-vip.pcfaster.baidu.co.th
 dl.2345.com
-dl.9xu.com
-dl.client.baidu.com
 dl.cm.ksmobile.com
-dl.eduancm.com
-dl.g.youku.com
-dl.img80.net
-dl.jianshunrui.com
 dl.kinbest.cn
 dl.kjava.sina.cn
 dl.mbsea.com
-dl.nx5.com
 dl.ops.baidu.com
 dl.reg.163.com
 dl.sybspools.com
 dl.union.ijinshan.com
 dl.uu.cc
-dl.wan.sogoucdn.com
-dl.xzqxzs.com
-dl.youjia2016.com
-dl12349.net
-dl1sw.baidu.com
 dl2.bav.baidu.com
 dl_dir.qq.com
 dl_dir2.qq.com
@@ -19418,42 +19289,27 @@ dlads.cn
 dldir2.qq.com
 dldir3.qq.com
 dldir5.qq.com
-dleke.com
 dlied5sdk.myapp.com
 dlied6.qq.com
-dlili.tv/ufile/22222.js
 dlimg.lovfp.com
-dload.qd.qingting.fm
 dlogs.bwton.com
 dlpifu.com
-dlrijiaele.com
 dlrtz.com
 dlsojb.cn
-dlsw.baidu.com
-dlsw.br.baidu.com
 dlswbr.baidu.com
-dlxxjsh.top
-dlzjdesign.com
 dm-hl.toutiao.com
 dm-lq.toutiao.com
 dm.388g.cc
-dm.51okc.com
 dm.92to.com
 dm.aizhan.com
 dm.bytedance.com
 dm.chalook.net
-dm.fsyzcs.com
 dm.gbeik.com
 dm.isnssdk.com
-dm.jb51.net
-dm.jinshasi.cn
 dm.jsyst.cn
-dm.jy135.com
 dm.kantsuu.com
 dm.ppzuowen.com
 dm.pstatp.com
-dm.pw0.cn
-dm.riji.cn
 dm.sanwen.net
 dm.sanwen8.com
 dm.sb580.com
@@ -19462,7 +19318,6 @@ dm.video.weibocdn.com
 dm.wo.com.cn
 dm.ws8.org
 dm.yjbys.com
-dm1.tom61.com
 dm50.jkyd.net
 dm50.yxlady.com
 dmacore.kejet.com
@@ -19471,27 +19326,19 @@ dmaoaikufn2.com
 dmapp.youku.com
 dme.lchzwz.com
 dmeia.xyz
-dmfjeu.xyz
 dmg.digitaltarget.ru
 dmm.aizhan.com
 dmp-data.vip.com
 dmp.kejet.net
 dmp.sina.cn
-dmpclick.deliver.ifeng.com
 dmrtb.com
 dmt.qcrx.cn
 dmtrack.buy.qq.com
 dmtrck.com
-dmvckj.icu
-dmxfdp.xyz
-dmyrza.com
 dn-growing.qbox.me
-dn3.ixinwei.com
 dn7788.com
-dnceqzz.icu
 dncvj.cn
 dnightwish.xyz
-dnrf0215.com
 dns.jd.com
 dns.m.sm.cn
 dns.qiyipic.iqiyi.com
@@ -19501,86 +19348,56 @@ dns.weibo.cn
 dns.weixin.qq.com
 dns2.q2cdn.com
 dns2.titannetwork.cn
-dnvus.com
 dnweq5z5g.com
 dnyzbp.cn
-dnzmhr.xyz
 do-not-tracker.org
-do.lymstsc.com
-do69ifsly4.me
 doc.go.sohu.com
 doca182.com
 doccd.xyz
 docs.c-ctrip.com
-dodhvug.cn
 doh.iqiyi.com
 doh.ptqy.gitv.tv
-dohihf.com
-doiney.pandasone.com
-dojyiu8.com
-dol.deliver.ifeng.com
-dolphin.deliver.ifeng.com
 dolphin.ftimg.net
 dolphin4.ftimg.net
 domain.aishengji.com
-domcwlxin.360doc.cn
-domed.shenbimall.com
 domob.cn
 domob.com.cn
 domob.net
 domobcdn.com
 domp4.cc/js/wcount.js
-donchen501.cn
-dong.aeimmmj.cn
 dongmansoft.com
-dongya.org
-dontblockme.modaco.com
 donwgdsqq.com
 dopa.com
 dorangesource.alicdn.com
-dosre12.xyz
 dot.eporner.com
 dot2.eporner.com
 dotcounter.douyutv.com
 dotmore.com.tw
 dotserver.douyucdn.cn
 dou777.com
-doubanio.top
 doubleclick-cn.net
 doubleclick.com
 doubleclick.ctfile.com
 doubleclick.net
-doubleclick.tv002.com
 doublejump.top
-doubleplay-conf-yql.media.yahoo.com
-doubleverify.cn
 doubleverify.com
 doudao.cn
 doudouguo.com
-dougou88.com
 doumob.com
-douyaobuy.com
-down.91wangmeng.com
 down.apps.sina.cn
 down.bugeyu.com
-down.dashendown.com
 down.diannaodian.com
 down.laomaotao.net
 down.paperyy.com
 down.winads.cn
 down.winbaicai.com
-down.xiazaidc.com
-down.xiazaiyuan.net
 downali.game.uc.cn
 downlaod.xiaocen.com
-download.123cw.cn
 download.2345.cn/2345yd1/apk/
 download.2345.com
-download.350.com
 download.adsage.com
 download.bav.baidu.com
 download.changhong.upgrade2.huan.tv
-download.coolguang.com
 download.fuyuncc.com
 download.mackeeper.com
 download.mediaget.com
@@ -19589,9 +19406,7 @@ download.qidian.com
 download.sd.baidu.com
 download.sj.qq.com
 download.wan.sohu.com
-download.zhushou.sogou.com
 download1.vzuu.com
-download3.123cw.cn
 downloada.dewmobile.net
 downloadb.dewmobile.net
 downloadxml.changhong.upgrade2.huan.tv
@@ -19602,68 +19417,32 @@ dp.559.cc
 dp.im.weibo.cn
 dp3.play.aiseet.atianqi.com
 dp3.qq.com
-dpbgnf.xyz
 dpbolvw.net
-dpijohb.icu
-dpjzzgw.cn
 dpm.demdex.net
-dps.499.cn
-dps.shouji56.com
-dps.wtdtjs.com
 dpvc.39.net
 dpvc1.qqyy.com
 dpvc2.qqyy.com
 dpvchos.qqyy.com
 dpvcimg.qqyy.com
-dpw202504.com
 dq06u9lt5akr2.cloudfront.net
-dqazwsxd.xyz
-dqcgkpp.icu
-dqjojx.xyz
-dqq.lnfund.org.cn
-dqsft.com
 dr.holaworld.cn
 dragoncent.com
 dragonib.com
 dragonparking.com
-drawfxk.com
 drbdlx.cn
 drd.hauchi.com.tw
 drdj.m.gxwztv.com
 drdwy.com
 dreamfull.cn
-dreamlikeverse.com
-drebz4f.shop
 dreemdmbabys.oss-cn-guangzhou.aliyuncs.com
-drenling.vip
 dreport.meituan.net
 dressimage.img-cn-beijing.aliyuncs.com
-drfvtgbyk.xyz
-drlsf.com
-drm.cmgame.com
-drmcmm.baidu.com
 drml.video.iqiyi.com
 drs.wtzw.com
-drsw.m.yuyouge.com
-drvmy.ats68.cn
 drxrc.com
-ds-ll.serving-sys.com
-ds-pc.admsger.com
-ds-pv.iqu-operation.com
-ds.jlbksy.com
-ds.serving-sys.com
-ds4x53xfg4f53gh453h.top
-dsadas.hydp188.com
-dsaeerf.com
 dsaki8cere.com
-dsawdsc.com
 dsbjdeh.cn
-dsbt7.com
-dsdklnks.com
-dshapv.xyz
-dshasdzxc.com
 dshrx.com
-dshtyubnjgvmb.com
 dsjgtwl.com
 dsjsee.dqgpb.com
 dslenggui.com
@@ -19678,9 +19457,7 @@ dsp.adfarm1.adition.com
 dsp.com
 dsp.edm.weibo.cn
 dsp.fcbox.com
-dsp.hypers.com.cn
 dsp.pro.cn
-dsp.send.microad-cn.com
 dsp.simba.taobao.com
 dsp.toutiao.com
 dsp.youdao.com
@@ -19691,106 +19468,63 @@ dspmnt.autohome.com.cn
 dspmy.ge95.com
 dspsdk.pinduoduo.com
 dspserver.ad.cmvideo.cn
-dsqzk.cn
 dss0.bdstatic.com
-dstbekdf.xyz
-dstbunkfw.xyz
 dstmsz.click
-dsxdn.com
 dt.adsafeprotected.com
-dt243100.com
-dtckvpc.cn
-dtfyhdghsd.online
-dtnaximya.360doc.cn
-dtrcw.cc
 dtrk.slimcdn.com
-dts.akamai.startappexchange.com
 dtscout.com
-dtsxn.cn
 du-app.cn-hangzhou.log.aliyuncs.com
 du.jd.com
 dualstack-logs.amap.com
-duanat.com
-duanyanglun.net
 duapp.com
 duclick.baidu.com
-dugbvb.com
 dugesheying.com
-dui.suiji.red
 duier.top
-duiwai.baidu.com
 dumedia.ru
 duodada.com/Tpl/default/system.js
 duodunj.com
 duodutek.com
-duoyidd.com
 dup.baidustatic.com
-duration.logger.baofeng.com
 durh8bqy5e.com
-dushimj.com
 dutils.com
 duusuu.com
 duxiaoman.com
 duxiaomanfintech.com
-duxingangtiaoban.com
-duyewnf.icu
-duyihu.net
-duyixpy.top
-duyvtanrheje.xyz
 duzhanread.cdn.bcebos.com
 duzhongkj.com
 dv.amtwcvh.cn
-dv.taolingjing.com
-dv8c1t.cn
 dvb.pandora.xiaomi.com
-dvbnmikxh.xyz
-dvclw.cn
-dvenkbn.icu
-dvnqhdmze.xyz
-dvnsdo.com
 dvr8.com
 dvs.china.com
 dvsend.china.com
 dvser.china.com
 dvser02.china.com
 dvtednm.cn
-dvv9dkv.site
 dvx-android.0.0.0.0.cn
-dvzk66.cn
 dw-reader.meizu.com
 dw.com
 dw.koudaibl.com
 dw.xcar.com.cn
 dw3wytlo38.com
 dw998.com
-dwa.okwan.cn
 dwfjtz.xyz
 dwibjkdsn.com
 dwin1.com
 dwuupq.com
-dwyngjb.icu
-dx1200.com
-dxlxjvmo.icu
 dxmstatic.com
 dxp.baidu.com
 dxpmedia.com
 dxprla.m.qxs.la
 dxqck.com
 dxssiyi.com
-dxwsty.cn
 dxyeyf6ecy.adobe.io
 dxzky.love
 dy44.live
-dy47.live
-dyb.jdcbuy.com
-dybz
 dybz*
 dycloud.volces.com
 dycwt.cn
 dydab.com
 dyeperd.icu
-dygtulfe.icu
-dyhnbgtsl.xyz
 dykeep.com
 dym74.cc
 dyn.tnaflix.com
@@ -19799,22 +19533,15 @@ dynamic.zol.com.cn
 dynamicad.kfc.com.cn
 dyp2p-ali.douyucdn.cn
 dyp2p-hw.douyucdn.cn
-dysohvv.com
 dytt8.com/js*
 dyv86qq19o.com
 dyxz*.com/static/gdw.js
 dyxz*.com/static/jquery.js?
 dyzt55url8.adobe.io
-dz2017.zdzxyplyt.com
 dzais.com
-dzfzfv.xyz
 dzigj.com
-dzisou.com
 dzjzg.com
-dzkwj0y.xyz
-dzl.baidu.com
 dzpk40da28.com
-dzz.wankeedu.com
 dzzt-video.cbread.cn
 e-ad-monitor.huya.com
 e-goblin.hupu.com
@@ -19822,253 +19549,99 @@ e-p4p.163.com
 e-u1.ubixioe.com
 e.0.0.0.0.cn
 e.0.0.0.0.com.cn
-e.027blzs.com
-e.0531mnk.net
-e.1919388.net
-e.28487.net
-e.51xmgys.com
 e.91.com
-e.aa985.cn
-e.acaog.com
 e.acaox.com
 e.ad.xiaomi.com
-e.admin60.com
-e.afvfe.cn
-e.anmeilai.net
 e.apxyz.com
 e.baidu.com
-e.bapkt.com
 e.bbvjs.com
-e.bentengcn.com
-e.bokanedu.net
-e.bsnnk.com
-e.bvoer.com
 e.cbeif.com
 e.ccunf.com
-e.cdfzcz.com
-e.chfuw.com
 e.cjieh.com
-e.ckikq.com
-e.cn-3drp.com
-e.codlw.com
 e.coenr.com
-e.crashlytics.com
 e.cuomm.com
 e.czggcj.com
-e.daishuxy.com
 e.danrs.com
 e.deimm.com
-e.diogv.com
-e.diupp.com
-e.dnfeu.com
-e.dsjre.com
-e.dunmm.com
 e.duomeng.org
-e.dxmci.com
 e.dzairen.com
-e.e7001.com
-e.e70123.com
 e.ehxyz.com
-e.emgwq.com
-e.enjuk.com
-e.ennmt.com
 e.fbaix.com
 e.fbaot.com
 e.fimky.com
-e.fkkse.com
 e.fkogs.com
 e.focuscat.com
-e.fstaw.com
-e.fwjoi.com
-e.fzyda.com
 e.gbieg.com
-e.gglay.com
 e.gxjfh.com
-e.gxkyl.com
-e.harbinbaojia.net
-e.hellomingpian.com
-e.hgrqp.com
-e.hissq.com
 e.hjryl.com
-e.hk7799.net
-e.hkmqp.com
 e.hmhqp.com
 e.hogyp.com
-e.hpzyl.com
 e.htper.com
 e.huaas.com
 e.hunpp.com
 e.huoas.com
-e.hurnt.com
 e.hyzui.com
-e.icyrd.com
-e.iierq.com
-e.infvb.com
-e.irauz.com
 e.irkuj.com
-e.iruad.com
-e.ishowms.com
 e.jdaot.com
 e.jgkto.com
 e.jiaas.com
-e.jiirz.com
-e.jioeg.com
-e.jkert.com
 e.jlkja.com
 e.jltdbyq.com
 e.jnsdkjzs.com
-e.joyxv.com
-e.juyzr.com
-e.jwiyr.com
-e.jxxiangchu.com
-e.kcooy.com
-e.kewro.com
 e.khuoy.com
-e.kjfhe.com
-e.kjhfy.com
-e.kl6636.net
-e.ksttwz.com
 e.kuaishou.cn
 e.kuaishou.com
-e.kunpp.com
-e.kwjkd.com
 e.kxhie.com
-e.lancedu.com
 e.lfdydk.com
 e.lovezhishou.com
-e.lyjz001.com
-e.lzytt.com
-e.md0z4dh.com
-e.meizhuanghe.com
-e.miaoxinqipei.com
-e.mightiger.net
 e.miiuv.com
-e.mmkvi.com
-e.mozist.com
 e.mqgpo.com
-e.mrsasharingspace.com
-e.mrtuo.com
-e.mushizhubao.com
 e.nduop.com
 e.neijh.com
 e.nejup.com
 e.nernv.com
-e.nexac.com
 e.nfkos.com
-e.nmtouzi.com
 e.nnfiy.com
-e.nwxzs.com
 e.nxypz.com
 e.oesnw.com
 e.okfhn.com
-e.opqsr.com
 e.oyrim.com
-e.pbino.com
-e.picbr.com
 e.plerv.com
 e.pomkl.com
-e.poonscn.com
 e.pubbirdf.com
-e.puooi.com
-e.pwjhg.com
-e.pyerc.com
-e.qiaoyuwang.com
-e.qingzhencai.net
-e.qiyunmuye.com
 e.qq.com
-e.qsove.com
 e.qvxyz.com
-e.qxfly.com
 e.resmv.com
-e.ricpt.com
-e.rmwdn.com
-e.romgv.com
 e.sanitwealth.com
-e.shenyunkeji.com
-e.sjuqc.com
-e.sosjyx.com
-e.srrux.com
-e.suehy.com
 e.szqifu.com
-e.t71q.com
-e.tdtsd.com
-e.tiantianedu.net
-e.tick0.com
-e.tiojk.com
 e.tuoaa.com
 e.ueram.com
-e.uissm.com
-e.v02u9.cn
-e.vaxyz.com
-e.vbaiu.com
-e.vouky.com
-e.vvocm.com
 e.wcjup.com
 e.weixingshexiangji.net
-e.wikigifth.com
-e.wjhehaofc.com
 e.wkjhd.com
-e.wnxcg.com
-e.wonwg.com
-e.wsxxu.com
-e.x.cn.xtgreat.com
 e.xdkje.com
 e.xeihy.com
-e.xetvb.com
 e.xiangchim0.com
 e.xiaohongshu.com
 e.xikdn.com
 e.xkqpco.com.com
-e.xlsschina15.net
-e.xmgysweb.com
 e.xpjis.com
-e.xxkio.com
-e.yageben.com
-e.yangjingbang.net
-e.yerpt.com
 e.yicang8.com
-e.yidulive.net
-e.yingchengtou.com
 e.ynnke.com
 e.yoiur.com
-e.youweiprint.com
 e.ysdangan.com
-e.ysdhe.com
 e.yuxyz.com
-e.ywbwsm.com
-e.yycqc.com
-e.yyeks.com
-e.yyjhf.com
-e.zabxb.com
-e.zhuyuanp.club
-e.zhuyuanp.shop
-e.zhuyuanp.top
-e.zjkdaikuan.com
-e.zkwsdf.com
 e.zunss.com
 e189.21cn.com
 e1yrns9aw.com
 e49.xyz
-e54.e5449949.vip
-e5m2gp.sujev.cn
 e5nnk.com
-e61auf6t8.cc
-e7001.com
-e7002.com
 e7009.com
-e701.net
-e70123.com
-e7015.com
-e704.net
-e705.net
 e706.net
-e708.net
-e719.net
 e9377f.com
 eabids.com
 eacash.streamplay.to
 eajyy.com
-eamqbaqzaewwq.top
 eap.big5.enorth.com.cn
 eap.enorth.com.cn
 earmasterchina.cn
@@ -20080,39 +19653,25 @@ ebb22.922-992.icu
 eblnzoq.cn
 ebook.res.meizu.com
 ebp.renren.com
-ebscb0l.xyz
 ebten.xyz
-ebuqxsjq.com
 ebyrhh-gf.185118788368.cos.ap-o.freespace.top
-ec.kejet.net
 ec3-core-lq.ecombdapi.com
 eccbb.com
-eccki.cn
 echatu.com
 eclick.120ask.com
-eclick.360doc.com
 eclick.baidu.com
 eclkspbn.com
 ecma.bdimg.com
 ecmb.bdimg.com
 ecmc.bdimg.com
 eco.taobao.com
-ecoefh.com
 ecom3-normal-lq.ecombdapi.com
 ecom5-normal-lq.ecombdapi.com
 ecombdapi.com
 ecombdpage.com
-ectyet.top
 ecuc123.net
-ecudsc.cn
-ecwmvlhy.com
-ed.aijielang.cn
 ed.g2q3e.cn
-ed.gumoda.top
-ed.sczhilong.cn
-edd26.yingguo996.com
 eddong.com
-edesf.xyzxmark.cn
 edg-n2.top
 edge.ads.twitch.tv
 edge.api.flagsmith.com
@@ -20125,130 +19684,61 @@ edgelib.net
 edigitalsurvey.com
 edimob.com
 ediuschina.com
-edncui.net
-edong.link
-edoshbw.top
-edssnet.changchunets.com
 eduancm.com
-eduizioq.com
-eduzzjy.com
 edyt1mcjm4.com
-ee4kdushuba.com
-eedudwr.cn
-eee.eh39.co
-eee.kj78.org
-eee.ttyy888.co
-eeee500.com
-eeerr1119.zucow.com
-eejwvwoo.xyz
-eers0cy.com
-eexlgyn.cn
 eezdx.erc.18183.com
 ef-dongfeng.tanx.com
 efangcdn.com
-eff.005www11w.top
-eff.inte.sogou.com
-eff14.914-991.icu
-effectivehealthy.cn
 effectivemeasure.com
 effectivemeasure.net
 efu871zc4.com
 efusc.com
-efvsyhbf.xyz
 eghyahl.cn
-egipsbvlgn.xyz
-egrent.cn
-egsxdp.cn
-ehd.baike.com
-eheb8.cn
-ehfjup.xyz
 ehg-youtube.hitbox.com
-ehk.trenhdg.com
 ehkyqsuth.com
 ehxyz.com
-eiadf.xyz
-eifyeldw.top
-eignky.xyz
-eileenjaney.com
-ein.51yingfa.com
 eiv.baidu.com
-eiykmtb.cn
 ejieban.com
-ejolul.xyz
-ejzr.golden1.sogou.com
 ekdky.cn
-ekeide.com
 eknpl8bhz.com
-eland.doublemax.net
 electric-shop.yaoguo.com
-elegant-creator.com
 elevatorpartsbuy.com
 elinvarpayola.com
-elopatchwork.com
-elsmom.xyz
-elsynmlw.fun
-eltdeh.top
 em.baidu.com
 email.getresponse.com
 email.mailgun.net
 emar.com
 emarbox.com
 embbl8sy3.com
-embnvut.com
 emdcadvertise.eastmoney.com
-emilyz.top
 emjcd.com
 emma-414870e223.huodonghezi.com
 emoticon-sns.iqiyi.com
 emoticon.sns.iqiyi.com
-ems.youku.com
-emss.zjhim.com
 en.shenyun.com
 en.shenyun.org
 enar18ahs1.com
 endlesshandbaglinked.com
 endowmentoverhangutmost.com
-enennsa.gushiwen.cn
 engine.dcad01.com
 engine.lvehaisen.com
 engine.tuia.cn
-enhad.xyz
 enjihdh0t.com
 enl2.96845.com
-ent.djlacgc.top
-ent.lpvbupak.shop
 ent1.12584.cn
 entry-su1.ubixioe.com
 entry.baidu.com
-entsnotesq.fun
-eo.chaungpin.top
-eo.dongdm.cn
-eo.jinzpeng.cn
-eo.umlzk.xyz
 eoyqzzk.cn
 ep1.adtrafficquality.google
 epaes.com.cn
-epernn.cn
-eplwgq.cn
-epoid.xyz
-epoun.top
 epowernetworktrackerimages.s3.amazonaws.com
 epro.sogou.com
-epxlt.xyz
-eqghuu.com
 eqlidke.cn
-eqqi.cn
 er.dcloud.net.cn
-er.dlhygj.com
 eraaoec.cn
-ercnrxa.cn
 erdoscs.com
 erebor.douban.com
 erfdiasl.com
-erfskhnpter.xyz
-ergodicitytech.com
-erjiyouhuiquan.com
-erlirscid.com
 err.ifengcloud.ifeng.com
 errc.flysleep.cn
 errc.zztfly.com
@@ -20261,20 +19751,8 @@ errnotice.oss-cn-shenzhen.aliyuncs.com
 error.baidu.com
 ers.baidu.com
 ert.pengwenli.top
-ertgbme.com
-erty0yx.com
-erwdesf.com
-erwqw.zh1155.com
-erwr.ydjskvpd.com
-esanciw.top
-esgher.fun
-esgher.site
 eshm72fwql.com
-eslbahw.top
 espn-ak.starwave.com
-esptj.com
-esrpxyahzna.bid
-estcruden.biz
 et-eus.w.inmobi.com
 et.tanx.com
 etahub.com
@@ -20282,13 +19760,10 @@ etest.dangcdn.com
 eteun.cn
 ether-pack.pangolin-sdk-toutiao.com
 ethicalads.io
-ethod.gzgmjcx.com
-etienlw.top
 etl-xlmc-ssl.sandai.net
 etl-xlmc-ssl.xunlei.com
 etl.xlmc.sandai.net
 etl.xlmc.sec.miui.com
-etlanaberez.fun
 etregh.fun
 etrvfx.xyz
 eu-gmtdmp.gd1.mookie1.com
@@ -21910,40 +21385,25 @@ hubcloud.com.cn
 hubiazhi.com
 hubojd.com
 hudiecaifu.com
-hudong.pl.youku.com
 hugelog.fcbox.com
 hui.sohu.com
 huichuan-mc.sm.cn
 huichuan.sm.cn
-huicpu.com
 huid.ad.360.cn
-huifangwen.com
 huihuiqi.com
 huimee.net
-huiruwei.com
 huishenghuiying.com
 huishenghuiying.com.cn
 huitoukao.com
 huixuanjiasu.com
 huiyelu.com
-huiyigou111.com
 huiyueting.com
-huizhoumi.com
-hujunhao.name
-humanding.com
 hummingexam.com
-hunpingou.com
 huodong.ios.shouji.360.cn
-huodong.pl.youku.com
-huodong.vip.youku.com
 huodong.weibo.cn
-huoju.asia
 hushenqiquan.com
 hv.code.tanwanyx.com
 hv3lixzlc.com
-hvdath.xyz
-hvdswb.tnhjwrs.com
-hvr.tjkfcnn.cn
 hw-ot-ad.a.yximgs.com
 hw-p2p-pull.video-voip.com
 hw-p2p-v2.pull.yximgs.com
@@ -21951,47 +21411,24 @@ hw-p2p.pull.yximgs.com
 hw.zuimeitianqi.com
 hw6.com
 hw8jjyemv9.com
-hwfoct.icu
-hwgzp5.com
 hwivedn.icu
-hwnod.xyz
 hwpub-s01-drcn.cloud.dbankcloud.cn
-hwt.player888.cn
-hwwzqi.cn
 hx3m5vq.com
-hxadt.com
-hxdwsfg.cn
-hxg6.t906377.vip
-hxhohd.xyz
-hxinitv.icu
-hxjs.tool.hexun.com
 hxkyuwr1040.vip
 hxsame.hexun.com
 hxspc.com
-hxstfxx.cn
-hxueu.code.weddingeeos.com
-hxwxfc.cn
-hxwxffc.cn
 hxyifu.com
 hxyx360.com
-hy.luassane.cn
 hy040803.298754.cc
 hybrid.miniapp.taobao.com
 hydlpcdn.cdn.huya.com
 hydra.alibaba.com
 hye.comp.360os.com
-hyeqp.xyz
-hyfh.benbaisteel.com
 hyfyuan.com
-hyidlu.com
 hylmfeifei.com
-hylmxing.com
 hypeapp.cn
 hyperpromote.com
 hypersnap.net
-hypwbv.xyz
-hys4.com
-hystq.com
 hyt.comp.360os.com
 hytgj.com
 hytzp.cn
@@ -22000,17 +21437,8 @@ hyz86.com
 hz.miercn.com
 hz.mmstat.com
 hz.shouyoutv.com
-hz.youku.com
-hza01.com
-hzaibi.com
-hzdh1114.izeokt.cn
-hzdmacore.kejet.net
 hzhabei.cn
 hzhuang.wang
-hzhyhm.com
-hzrghx.xyz
-hzsod71wov.me
-hzvcaadn.icu
 hzxfmc.com
 hzyuw.com
 i-fk.cn
@@ -22023,23 +21451,18 @@ i-shadow2.ke.com
 i.bigmir.net
 i.cidianwang.com
 i.clkservice.youdao.com
-i.dreamfull.cn
 i.flow.browser.oppomobile.com
 i.gdt.qq.com
 i.go.sohu.com
 i.haloapps.com
 i.hao61.net
 i.holalauncher.com
-i.huilixieye.net
 i.isnssdk.com
 i.jiathis.com
-i.jyhwt.cn
 i.l-new.inmobicdn.net
 i.l.cnn.net
 i.l.inmobicdn.net
-i.laifupal.com
 i.liadm.com
-i.ma.social-touch.com
 i.meituan.com
 i.mmcdn.cn
 i.qchannel03.cn
@@ -22055,16 +21478,8 @@ i1.go2yd.com
 i1236.net
 i16-tb.isnssdk.com
 i2.akjunshi.com
-i3818.com
-i3fei057.top
-i3oof030.top
-i4dx.dy03bw0.pro
 i5.akjunshi.com
-i670.cimumusic.com
-i7akpd1.xyz
-i7pnx0t.cn
 i82jic36v.com
-i92xue.com
 ia.ctags.cn
 iacpromotion.s3.amazonaws.com
 iad-01.braze.com
@@ -22080,7 +21495,6 @@ iad.apple.com
 iad.g.163.com
 iad0ssl.pcauto.com.cn
 iad0ssl.pconline.com.cn
-iadc.qwapi.com
 iadcontent.apple.com
 iadctest.qwapi.com
 iadfeed.iad.apple.com
@@ -22089,42 +21503,29 @@ iadmatvideo.nosdn.127.net
 iadmoo.apple.com
 iadmusicmat.music.126.net
 iadmusicmatvideo.music.126.net
-iads.xinmin.cn
 iadsdk.apple.com
 iadsdk.qtlcdn.com
-iadworkbench-soak.iad.apple.com
 iadworkbench.apple.com
-ianyshare.xyz
 ias-feeds-cn.heytapmobi.com
 iask.qq.com
 ib-hl.snssdk.com
 ib.adnxs-simple.com
-ib.adnxs.co
 ib.adnxs.com
 ib.snssdk.com
 ib.snssdk.com.edgekey.net
-ibafnw.cn
-ibanners.empoweredcomms.com.au
 ibgdd67.top
-iblcsjmyygfmc.website
-ibozys.cn
-ibqkjbw.com
 ibreeno.com
 ibrowser.feeds.heytapmobi.com
-ibwqfpo.xyz
 ic.adobe.io
 ic.snssdk.com
 ic.wps.cn
 icast.cn
-icdxc.com
 iceudpstat.xdrtc.com
 ichannel.isnssdk.com
 ichannel.snssdk.com
 ichannel.snssdk.com/check_version*
 ichaosheng.com
-iciclle.com
 icn.southmoney.com
-ico.58pic.com
 icon.cnmo.com
 icons.mydrivers.com
 iconworkshop.cn
@@ -22135,107 +21536,58 @@ id6.me
 ida.cnool.net
 ida.webank.com
 idasai.com
-idawziv.cn
-idc9pk.com
 idcot.com
 idcqi.com
 idd1.com
-idealads.net
 identified.cn
 identify.hotjar.com
 idfa2.shuzilm.cn
-idianfang.com
 idm-su.baidu.com
 idmchina.net
 ido.gepush.com
 ido.getui.net
-ids.deliver.ifeng.com
 ids1.deliver.ifeng.com
 idsync.rlcdn.com
-idubwz.cn
 idx.m.hub.sandai.net
-idynbff.cn
 ie8eamus.com
-iebar.baidu.com
 ieeod0.com
-iefmvk.cn
-iemwbu.cn
-ieor.2290059.xyz
-iephrenhq.com
 ietheivaicai.com
 if.mingxing.qq.com
-if1512.com
 iface2.dns.iqiyi.com
 ifacelog.dns.iqiyi.com
 ifacelog.iqiyi.com
-ifdvlh.cn
 ifeng.com/*&adids=
 ifeng.com/showcode
-ifengad.3g.ifeng.com
-ifewo.xyz
 iflyad.bj.openstorage.cn
 iflyad.bjb.openstorage.cn
-iframe.travel.yahoo.com
 ifs.tanx.com
-ifsdg.xyz
-ig.nukefans.net
 igame2steam.com
 igetnaughty.com
 igexin.com
 igidx20u6.com
-igj5y.yongchanghengyuan.com
-ignslkgs.com
-ignulsniy.com
-igscn.com
 ih.adscale.de
 ihav-cse.avlyun.com
-ihclam.cn
-ihtqqws.cn
-ihualun.com
-ihuanmei.com
-ihwdun.xyz
 ii.gdt.qq.com
-ii.joqtfa.cn
 ii4mju7bta.com
 ii632z81q4.com
-iia1.pikacn.com
 iiad.com
 iiewl.com
-iifyeldo.top
 iii.6park.com
-iikrmw.xyz
 iis1.deliver.ifeng.com
 iis3g.deliver.ifeng.com
-iisl7wpf.me
-ijfksdwe.xyz
-ijgbuj.xyz
-ijgocb.cn
-ijkmafsf.xyz
-ikcode.baidu.com
 ikesepsckslp.cn
-ikhwh4456djsjfdfa.mbhkgit.com
-ikjwmfeds.xyz
 ikkdm.com/mg/show2.js
-iklda.cn
-iknwqdpo.xyz
-ikunikun.xyz
 il8r.com
-ilade.xyz
 ilaohuyou.xyz
 ilce.alicdn.com
-ildopxge.com
-iluckysf.net
 ilyf4amifh.com
 im-x.jd.com
 im.ov.yahoo.co.jp
-im1.56zzw.com
 im58log.58.com
 im64.jpush.cn
 ima3vpaid.appspot.com
 imads.rediff.com
 image-ad.sm.cn
-image.139y.com
-image.9duw.com
 image.box.xiaomi.com
 image.csslcloud.net
 image.fsyule.net
@@ -22245,7 +21597,6 @@ image.hh010.com
 image.hj217.com
 image.hpplay.cn
 image.linrol.cn
-image.p4p.sogou.com
 image.qj175.com
 image.uczzd.cn
 image.yafytg.cn
@@ -22256,22 +21607,17 @@ image3.chelaile.net.cn
 imageads.codoon.com
 imagecloub.com
 imagelx.yidianzixun.com
-images.avsmt.cn
 images.chinaz.com
 images.enet.com.cn
 images.fastclick.net
 images.gxsky.com
 images.intellitxt.com
 images.kxuexue.com
-images.millennialmedia.com
 images.outbrainimg.com
-images.pagechoice.net
 images.pinduoduo.com
 images.sohu.com
 images.startappservice.com
 images.taboola.com
-images.tyyjzs.cn
-images9999.com
 imageter.com
 imagzine.oppomobile.com
 imanhuapi.com/style/js/mpmh.js
@@ -22284,163 +21630,91 @@ imc.l.qq.com
 imdns.hpplay.cn
 ime-store-cdn.gtimg.com
 imedia.bokecc.com
-imeijiajia.com
 imfsr.lenovomm.com
 img-ad.oupeng.com
 img-c.heytapimage.com
 img-cdn-spot.ymcdn.cn
 img-dsp.oss-cn-beijing.aliyuncs.com
 img-x.jd.com
-img.031i12oe.shop
-img.031i12oe.xyz
 img.12584.cn
-img.3333333333333.xyz
 img.3sjt.com
 img.44444444444.xyz
-img.55555555555.online
 img.88ads.com
 img.91p51.com
-img.9duw.com
-img.ad.zhangyue.com
 img.adbox.sina.com.cn
-img.adnyg.com
 img.adnyg.com.w.kunlungr.com
 img.alimama.cn
 img.amp.ad.sina.com.cn
 img.applovin.com
-img.auction-ads.wpscdn.cn
-img.ayghbngnazh.xyz
 img.bzzyx.cn/dipiao.js
-img.ckcgsy.cn
 img.cmm.xmfish.com
-img.cxxyft.com
 img.dawenxue.org
 img.dubyc.com
-img.dydab.com
 img.eqbyc.com
 img.ercfh.com
 img.fd7c.com
 img.feitian001.com
 img.gaore.com
-img.gz9d.com
-img.huanagyehgn.xyz
-img.hylmxing.com
-img.il8r.com
 img.img18.com
-img.ishanggao.com
 img.jgchq.com
-img.jizzads.com
-img.juhagngj.xyz
-img.kanuxian.cn
-img.khlxw.com
-img.kuwanpx.com
-img.leiahngiuheong.xyz
-img.libdd.com
 img.ma.social-touch.com
-img.meipic.net
-img.mjhsghnwg.xyz
-img.qdscgj.com
 img.qqgeshou.com
 img.s8bbs.com
 img.scupio.com
 img.sheyuansu.com
-img.shznegh.xyz
-img.soweonglsh.xyz
 img.ssl.msdk.qq.com
 img.starpc.cn
 img.supfast.net
-img.syebgng.xyz
-img.tan5858.com
-img.taotaosou.cn
-img.tcdxt.com
-img.toppr.com.cn
 img.twcczhu.com
 img.uyangyong.cn
-img.vue-js.cyou
-img.wan.sogou.com
-img.wqpamgngnb.xyz
 img.wuben56.com
-img.xa9t.com
 img.xcy8.com
 img.xiacaidd.com
 img.xuenb.com
-img.yingshidiguo.cn
-img.yuwhehan.xyz
-img.yuyue007.cn
-img.zhangilihew.xyz
-img.zsj18.com
-img.zuowen8.com
 img.zx590.com
 img0.egou.com
 img01.51y5.net
-img01.taotaosou.cn
 img1.126.net
 img1.18183.com
 img1.g.pptv.com
 img1.jintang114.org
-img1.km.com
 img1.mekbet.com
-img1.nend.net
 img1.pcfg.cache.wps.cn
-img1.pszyzxh.org
 img1.sj.qq.com
 img123.ybjmjcwmqz.com
 img14.360buyimg.com
 img18.com
-img2.126.net
 img2.360buyimg.com
-img2.578965.com
-img2.cs153.com
 img2.g.pptv.com
 img2.hrccb.com
 img2.jiuzhilan.com
-img2.km.com
 img2.qekun.com
-img2.qqwangming6.com
 img3.126.net
 img3.funshion.com
-img3.fy1g.com
 img3.g.pptv.com
-img3.km.com
 img5.chkaja.com
 img6.126.net
-img80.net
-imgad.thepaper.cn
 imgad0.3conline.com
 imgad0.pcauto.com.cn
 imgad0.pconline.com.cn
 imgadpai.thepaper.cn
 imgaliyun.da.mgtv.com
 imgaliyun.res.mgtv.com
-imgapp.yeyou.com
-imgc.cymzc.com
-imgcacaca.vip
 imgcdn.store
-imgcdn.wapx.cn
 imges.wu65.com
-imgg.marketgid.com
 imgg.mgid.com
-imgp.cymzc.com
 imgpublic.ycomesc.live
 imgsdy8iyf8723y97g.top
 imgsreview.dftoutiao.com
-imgwdyey.com
 imgx.mediav.com
 imgxxx.shunxincar.cn
 imindmap.cc
 imjtv.cc
-immob.cn
-imneinei.com
 imp-cmp.hismarttv.com
 imp-toutiao-data.37.com.cn
 imp.ad.xelements.cn
 imp.ads.rgyun.com
-imp.asahi.com
-imp.gentags.net
 imp.go.sohu.com
-imp.madserving.com
-imp.optaim.com
-imp.pdb.madserving.com
 imp.voiceads.cn
 imp.xgo.com.cn
 imp.zdnet.com.cn
@@ -22456,22 +21730,14 @@ impservice-test.dictapp.youdao.com
 impservice.dictapp.youdao.com
 impservice.youdao.com
 impservice2.youdao.com
-impservicetest.dictapp.youdao.com
 imrworldwide.com
-imtmp.net
 in-addr.arpa
 in-page-push.com
 in.appcenter.ms
-in.gyeet.com
 in.hotjar.com
-in.jxhcyc.com
-in.mengpr.com
-in.mgwcn.com
-in.qzkxt.com
 in.treasuredata.com
 in.zog.link
 in1.feed.uu.cc
-in1.secure.uu.cc
 inad.com
 inapp.1sapp.com
 inapps.appsflyer.com
@@ -22480,11 +21746,8 @@ inb967.com
 inbox.clashofclans.cn
 inccnd.com
 inclk.com
-include.xs2345.com
-index.woai310.com
 indexexchange.com
 indexww.com
-indieclick.3janecdn.com
 indivdict.gtimg.com
 indivi-cdn-v6.shouji.sogou.com
 inews.gtimg.com
@@ -22495,7 +21758,6 @@ info.gomlab.com
 info.meihua.docer.com
 info.mina.xiaoaisound.com
 info.pinyin.sogou.com
-info.sec.miui.com
 info.stockstar.com
 info.yitsoftware.com
 info4.video.qq.com
@@ -22503,9 +21765,7 @@ infocenter.meizu.com
 informer.yandex.ru
 infotrack.gdt.qq.com
 ingameads.gameloft.com
-ingest.sentry
 ingest.sentry.io
-ini.litingxin.cn
 ini.update.360safe.com
 ininav.com/sites/default/files/js/js
 init.phpwind.com
@@ -22524,21 +21784,15 @@ inner-active.mobi
 inner-hw.huazirc.com
 innity.com
 innity.net
-inoprosport.su
-inowe.xyz
 inpage-push.com
 insenz.com
-insfengdata.com
 inside.bitcomet.com
 insight.adsrvr.org
 insight.ucweb.com
 insights.hotjar.com
-inskin.vo.llnwd.net
 inst.360safe.com
 instabug.com
 install.kugou.com
-install.sidesearch.lycos.com
-install2.kugou.com
 installer-drcn.hispace.hihonorcloud.com
 instreet.cn
 instv729.com
@@ -22546,9 +21800,6 @@ instv736.com
 insurads.com
 insuranceapi.gzjunbo.net
 int.dpool.sina.com.cn
-inte.sogou.com
-inte.sogoucdn.com
-inte.theta.sogoucdn.com
 intellitxt.com
 intely.cn
 inter1ads.com
@@ -22556,55 +21807,35 @@ interaction.bayimob.com
 interactive.huanqiu.com
 interest.mix.sina.com.cn
 internal-amis-res.cdn.bcebos.com
-intimidatepropel.com
-inudpbi.com
 invitemedia.com
 iobvmtx.xyz
-ioc.mmakd.top
-ioiksw.cn
-iojnask.com
-ionksfefe.xyz
 ios-dc.51y5.net
 ios-informationplatform.wps.cn
 ios.bugly.qq.com
 iosipa.b0.upaiyun.com
-iosppk.com
-ioswhi.com
 iot-eu-logser.realme.com
 iot-logser.realme.com
 iota.coloros.com
 ip-geo.iqiyi.com
-ip.hivps.xyz
 ip.tianqiapi.com
-ip.ws.126.net
 ip1398.com
-ip2.pxene.com
-ipadf.xyz
 iparty.asia
-ipc08dt.com
 ipengtai.huanqiu.com
 iperceptions.com
-ipgsgtptgatf.xyz
-iphonelog.shouji.baofeng.com
 ipic.staticsdo.com
 ipinfo.io
 ipinyou.com
 iplm.cc
 ipm.atm.cp31.ott.cibntv.net
 ipm.atm.youku.com
-ipqc5ejfe.icu
 ipsoazr.icu
 ipv4.gdt.qq.com
 ipv4.kkmh.com
 ipv4.shuzilm.cn
 ipv6.kg.qq.com
 ipv6.shuzilm.cn
-iqede.xyz
-iqgessh.icu
-iqgoukn.cn
 iqid.iqiyi.com
 iqiyi-mipdx.cn.miaozhen.com
-iqiyi.irs01.com
 iqiyim.adtrack.enlightent.cn
 ir-na.amazon-adsystem.com
 ir-sdk.dun.163.com
@@ -22612,48 +21843,30 @@ ir.mail.126.com
 ir.mail.163.com
 ir.mail.yeah.net
 irc.qubiankeji.com
-iris.iad.apple.com
-irnvf.lu.sogou.com
 iroby.com
 ironsrc.com
 ironsrc.mobi
 irpmt.mail.163.com
 irs01.com
-irs01.net
 irs03.com
 irs09.com
-irtefs.xyz
-iruacwa.xyz
 is-lq.snssdk.com
 is.snssdk.com
 is.snssdk.com.queniukw.com
-isancio.top
 isboost.co.jp
-isdfbvkvsc.xyz
 isecure.vivo.com.cn
 isee.weishi.qq.com
 ishaohuang.com
-ishop789.com
-ishowbg.com
-isine88.com
 iskyworker.com
-islbaho.top
 isrh8hj675.com
 isrpt-in.gdt.qq.com
 isrpt-vn.gdt.qq.com
 istreamsche.com
 isub.snssdk.com
 isub.snssdk.com.bytedns.net
-iswgnn.com
-iszbxqps.com
 it.snssdk.com.edgekey.net
 itad.linetv.tw
 itaoxiaoshuo.com
-item.ttkvod.com
-items.bingdiantao.com
-itheatmoran.com
-itienlo.top
-itjcqlp.icu
 itnuzleafan.com
 itpest.cn
 its-dori.tumblr.com
@@ -22663,76 +21876,38 @@ itweepinbelltor.com
 itxinrou.com
 ityangstudy.cn
 iu.snssdk.com.edgekey.net
-iufjkdjmsm.xyz
-iutr.uozwys.top
-iuu3j.xyz
-iuuff.com
-iuuiugbjd.xyz
-iuwkmpol.net
 iv6.gtimg.cn
 ivjkkq.xyz
 ivqtrjt.cn
 ivy.pcauto.com.cn
 ivy.pcbaby.com.cn
 ivy.pchouse.com.cn
-ivy.pclady.com.cn
 ivy.pconline.com.cn
-ivzfpwm.cn
-iwan.sogou.com
-iweiweb.com
 iwttbz.xyz
-iwuaym.icu
 ixav-cse.avlyun.com
 ixbua.xyz
 ixelrsd.cn
-ixisivomer.com
 ixjtpbj.cn
 ixnrmco.com
 ixpub.net
-iy3m.xm849qx.pro
 iycwl.com
-iyes.youku.com
 iyfbodn.com
 iyinghua.io/bar/
-iymgmtq.com
 iytnwiw0e1.com
 iytrn.xyz
-izeokt.cn
-izicai.xyz
 izq.lwaed633.vip
-j.6avz.com
 j.baminw.cn
-j.biquge520.cc
-j.br.baidu.com
-j.ccnovel.com
 j.chaorenjiaoshi.com
-j.dailiqing.net
-j.dipowang.cn
 j.fd7c.com
 j.guanjiabo.net
-j.hbwcl.com
-j.hongyangpai.com
-j.jimeilm.com
 j.kfd3sm2c.com
-j.qijijs.top
 j.qiqivv.com
-j.qiqiww.com
-j.s11.cn
-j.sc1369.com
 j.sdqoi2d.com
 j.wan.liebao.cn
 j.wit.qq.com
 j.xinshipu.com
-j.yljiaoluo.com
-j.ytbt.cc
-j.zhdap.com
-j.zlszw.com
-j1.piaobing.com
 j17.shangc.net
-j17.xiumu.cn
 j1bla75rck.com
-j1u9nlr3k.cc
-j3.jtezxmpb.xyz
 j31pozck4v.com
 j3818xx.cc
 j520s.gzcl999.cn
@@ -22740,67 +21915,32 @@ j5gv7t9sv.com
 j5z.cn
 j5z.cn.w.kunlunaq.com
 j6u8vwfmbj-1311321840.cos-website.ap-nanjing.myqcloud.com
-j6xz0.com
-j6zh4g0.cn
-j7182.hfxcsl.cn
-j7ifivzy.icu
-j8mxiaom.10lk.top
 ja.chushou.tv
 ja.gamersky.com
 ja.yushuha.com
 ja1.gamersky.com
 ja9377.com
 jack.okkkk.com
-jackaow.com
-jackdd.xyz
 jacklm1.com
 jacklm3.com
 jacksonyee.club
 jads.co
 jagcn.com
-jakid.xyz
-jakisity.top
 janapi.jd.com
-janwzsqi.icu
-jaowd.xyz
 japan.inmobi.com
-jashautchord.com
-jauql.top
 jav23.com
-javascript.trafficmanager.net
 javase.top
 javhd.com
-jayhou.top
-jb.32n.icu
 jb.4hw.com.cn
-jb.asqql.com
 jb.dianshu119.com
 jb.eastlady.cn
 jb.ecar168.cn
-jb.mbaidu.top
-jb.mnkan.com
-jb.tupianzj.com
-jbazhaheia.top
-jbcbuy.com
-jbflil.cn
-jbhhxd.xyz
-jbyy010.com
-jc.anhuilitian.net
-jc.xuqinqi.cn
 jc1.dayfund.cn
 jc7t7it24.com
 jcde.site
 jcen.avdog-t0065.vip
-jched3.com
 jcheys.com
-jciske.top
-jciwztfj.com
-jcjzikj.xyz
 jcm.jd.com
-jcpecb.com
-jct.maptu.cn
-jcwtml.icu
-jczzjx.com
 jd.sundxs.com
 jd2ujc.cn
 jd5c.top
@@ -23161,76 +22301,40 @@ js7405.mengchengbao.com
 js84.enyayinxiang.com
 js883.hnfpgm.com
 js883.yongkang6.com
-js9318.bllzgqbyp.com
 jsadt.com
 jsapi.html5.qq.com
 jsapi.qq.com
 jsb.qianzhan.com
 jsb.zijieapi.com
 jsc.adskeeper.co.uk
-jsc.marketgid.com
 jsc.mgid.com
-jscdn.99pps.com
-jscode.jbzj.com
-jsczde.cn
 jsdelivr.vip
-jsdocker.com
-jsebmcv.cn
 jsecoin.com
-jsgdvkjz.com
-jsjs.nthyn.com
 jskrnekewe.mofans.net
-jslbaha.top
 jsm.39yst.com
-jsm.9939.com
 jsm.godloveme.cn
-jsmwd.com
 jsmxkj.com
 jsncke.com
-jsnoownma.fun
-jsnp.golden1.sogou.com
 jsnywl.kfi8.com
-json.gewuwen.com
 jsonatm-wss.broker.tplay.qq.com
 jspg.cc
 jsppfqzqv.mcapxr.cn
-jssav4hk.xyz
-jssav6hk.club
-jssd.uumeitu.com
-jsuxnaoa.srlrjvz.com
 jswebcollects.kugou.com
 jsyunmy.com
 jsz6666.dhgycl.cn
-jszavs1.com
 jszctech.com
-jt.yunxiufang.net
-jtbunh.xyz
-jtienla.top
-jtjh.tw
 jtlopk.xyz
-jtpu9s.icu
-jtu24k.aoqinglv.cn
-jtug.code.poyang.com
 jtxh.net
-jtys8.com
 ju33.com
 juejin.cn
 juhuiwangluokeji.com
 juicyads.com
 juicyads.in
-jujcjz.xyz
-jumpe.58xmgys.com
-jumpm.58xmgys.com
 jumptap.com
-jundazulin.com
 junfull.com
 junkucm.com
 junshi8181.com
-juren0.com
 jusha.com
-just-machinery.com
-jutou5.com
-jutwzssh.icu
 juuoe.lrmzx.com
 juxiao.mediav.com
 juyu.app
@@ -23240,93 +22344,52 @@ juzifenqi.com
 juzijinke.com
 juzilm.com
 juzishuke.com
-jv0rlf.com
-jvjlkih.com
-jvljnb.xyz
-jvpyxve.cn
 jwddpvu.cn
-jweoe.xyz
 jwg365.cn
-jwhk.hfbqet.cn
 jwpltx.com
-jwqj.net
-jwylcrb.cn
 jwz.3conline.com
 jwzd.com.cn
 jx102.bldmx.cn
 jx5l78-wqt3wjfhuvpn-017.jmolpv.cn
-jx5m.com
-jxad.jx163.com
 jxbjt.com
 jxbtl.com
-jxcrnwc.xyz
-jxfxsw.com
 jxgd1688.com
-jxjzny.com
 jxlog.istreamsche.com
 jxlog.ksads.com
 jxlqgs.com
-jxmiyrh.icu
 jxtejf.xyz
 jxws603.top
-jxxiangchu.com
 jy4311.com
-jy8izgie.xyz
-jyc.njxczy.com
-jyd.fjzdmy.com
-jygiizv.icu
 jygkdcpust12.com
 jyhlo0.com
-jyno057.top
-jynthelon.com
 jyou568.vip
 jyqkijp.icu
 jystea.com
-jyt58.top
 jytjw.com
 jyvith.xyz
-jyz.fjtzjy.com
-jz.hgke8.cn
 jzapi.baidu.com
-jzdgn.cn
 jzdwl4.cn
-jzixypd.icu
 jzjxmj.com
 jzkapp.com
-jzm81.com
 jzt.jd.com
 jzts.cmpassport.com
-jzxpxj.xyz
-k.85wa.cn
 k.ctsywy.com
 k.ssp.qq.com
 k04y9ezfjw.com
 k0ub7yecy34y98z.djvod.ndcimgs.com
 k16e9b.com
-k1w5.me
 k2-dy-icy-ml-fclouddns.gslb.new.fclouddns.net
 k2-dy-icy-ml.gslb.ksyuncdn.com
-k2.dancihu.com
 k2.ofodai.com
-k2team.kyiv.ua
 k31bpzf.xyz
 k3bos.com
 k3l.cn
 k42kw.top
 k50202.com
 k5567.vip
-k5ggua.xyz
-k7f67a6s7.xyz
 k999.cc
-k9w4m.xyz
 kad.gotokeep.com
 kadmimage.biz.weibo.com
-kafka8.com
-kagdf.com
-kahgjjd.com
-kaiguangdou.com
-kaishq.top
-kaitongyewu.com
 kaiyun.io
 kaiyun.ky
 kaiyunwc.net
@@ -23334,53 +22397,29 @@ kameleoon.eu
 kandian.wkandian.com
 kanglingjiu.com
 kanwby.com
-kaosts.com
 karma.mdpcdn.com
-kart2ks.icu
-kas.keydot.net
-kasdwergv.com
-kasiklz.cc
-katelin.top
-kawa11.space
-kawo77.com
-kazigua.top
-kb.13pv.top
 kb1ve043.top
-kb5ke.xyz
-kb8ixcm.cn
 kbae.qiqqh.cn
 kbd-metrics-cn.heytapmobi.com
-kbneks00.online
 kbnetworkz.s3.amazonaws.com
 kbuu217.cc
 kc-valves.com
 kca8531.cc
 kcc4445.top
-kcnwe.xyz
-kcybtc.ezzgnn.info
 kdcl.pchome.com.tw
-kdcxhr.cn
-kddtri.cn
 kde.qq.com
-kdqnaec.cn
 kdu4127.cc
-kdvmnn.com
 ke5qjayz.nxudxjlgxep.love2077.com
-kebi1.top
 ked61ojxow.com
-kehbcv.top
 kejet.com
 kejet.net
 keke.cn
-kekop.cn
 kele4.com
 ken.kenxq.com
 kengi.top
 kepler.jd.com
 ker.pic2pic.site
-kermit.macnn.com
 kernelstatic.vivo.com.cn
-keryt.jnservo.com
 ketchapp.org
 kettledroopingcontinuation.com
 keydot.net
@@ -23389,170 +22428,68 @@ keyrun.com
 keyshot.cc
 keystone.mwbsys.com
 keystonex3.academy
-keyyou.net
-kfejnjs.cn
-kfewaz.zh1155.com
 kfhuihe.net
-kfkg280.pro
-kfluoa.com
 kfpicimage.xyz
 kfyg.xyz
 kgb-ifs.tanx.com
-kgcjgsa8.net
-kgeesh.site
-kgelugaz.com
-kgeshe.site
 kgfjrb711.com
 kgipadstat.kugou.com
 kgipadstatbak.kugou.com
 kgmobilestat.kugou.com
 kgmobilestatbak.kugou.com
-kguke.com
-khgjfm16.com
-kho3au7l4z.me
-kicnse.com
-kifyeldd.top
 kiiewncsjkmon.site
-kiitsl.icu
 killcovid2021.com/*.mp4
 kingdeecn.cn
 kinglog.feidee.net
 kingwam.com
-kinhincauking.website
 kinleung.cn
-kio.quanliyouxi.cn
 kiss.blockplus.cc
 kissfang.cn
 kissmetrics.com
 kisuiy.suhe.ink
 kiuys812v6.com
 kivo.fun
-kjanfwss.xyz
 kjgen.com
-kjggk1.xyz
 kjjs.stat.360safe.com
 kjkj.site
 kjp.cupid.iqiyi.com
-kjuwxmi.xyz
-kjvaqbyebqarl.top
 kjzb.last30geng389.top
-kk.braincf.com
-kk1744234844.bpmzabw.cn
 kk1747432032.sadott.cn
-kk2417456.pgszp.cn
 kk7kk.com
 kkcaicai.com
-kkisoo.com
-kkjjbb0704xdx3b1.nexzcard.com
-kkjshsj.com
-kklpe.xyz
-kklq05121p0i.com
-kklq05151p0i.com
-kkmbbvz.xyz
 kkpgv.kankan.com
 kkpgv2.kankan.com
 kkpgv2.xunlei.com
 kksdk.tapque.com
 kksp004.top
 kkylx.xyz
-kl-toys.com
 kl.67it.com
-kl.yditweb.cn
-kl91ccp.com
-klbvqqqj.com
 kld666.com
-kldmm.com
 klink.volceapplog.com
-kljslku.com
-klsdmr.com
-klufjdo.com
-klz28.com
-km.jianduankm.com
-kmadou.com
-kmbopoie.com
 kmbvclcac.com
-kmd365.com
-kmf87.top
-kmgfjc.cn
-kmhmyaj.cn
-kmhnk00.com
 kmihknj.cn
-kminker.xyz
-kmjndas.com
-kmmber.jmnwafa.xyz
-kmn1sk.com
-kmnhbr.xyz
-kmnhgna.com
-kmpl.rnqxp.cn
 kmpxq.cn
-kmr.enrosr.cn
-kmr.mjnbrt.xyz
 kmr.service.kugou.com
 kmrcdn.service.kugou.com
 kmwatsonc.events.data.microsoft.com
 kmwatsonc.telemetry.microsoft.com
-kmwqxqh.com
-kmyiubbv.xyz
-kmzayrt.cn
-kn-wk-2.cc
 kn.aishake.cn
-kn.archrug.com
-kn.barnfps.com
-kn.bjbrtc.com
-kn.chapnap.com
-kn.chgdf.cn
-kn.czzdf.com
-kn.dyscsm.cn
-kn.gzcce.cn
-kn.jzhrty.cn
 kn.nykps.com
-kn.qhdfxkj.com
-kn.qqqmdq.com
-kn.qzdaren.com
-kn.ynmhg.cn
-kn.zstjy.com
-kn.zzdahan.com
-knbtpty.xyz
 knicks.jd.com
-knjcsonpo.com
-knjmhmk.com
 knliylh.cn
-knlk2md.cn
-knmwrkw.xyz
-knnwdyou.com
 knsioha.wtumcbbs.space
-ko2v.eiya.net
-kob.adxkj.com
 kochava.com
-kod4pc293.com
-kodfn.xyz
-kodje3d3d.cc
-koljnda.com
 koowo.com
-kooyum.com
-kopde.xyz
-koudaikeji.info
-koukou7.com
-kovjo.com
-kowqd1.top
 kowqd3.top
-kowqd5.top
-kowqd7.top
 kowqd9.top
 kowuie.sydneypass.info
 kp12a.top
 kplayer.keepcdn.com
-kpsabnm.xyz
 kqagkeb.yachts
-kqubxdb.cn
 kqy1.com
 kqzyfj.com
 kr.axyqd.cn
-kr.sdykcloud.cn
 kr.sybspools.com
-krb8qmdc7.cc
-kreopbkabsit.com
-krr894.top
 krux.net
 krw.yrehdfer.com
 ks-adaptive.pull.yximgs.com
@@ -23560,107 +22497,56 @@ ks-p2p-v2.pull.yximgs.com
 ks-p2p.pull.yximgs.com
 ks.ferlytc.com
 ks.pull.yximgs.com
-ks66666661.com
-ks8kjcefx5jc.me
-ksadrewrty.com
 kscly.com
-ksdayhtj.shop
-ksdayhtl.xyz
-ksdsuzhou.com
-kshuiz.top
 ksinhgyaisn.xdai.site
 kskwai.com
-kslbahd.top
 ksnhisw.moyangxiangshop.com
 ksnia.jincheng-bio.com
 ksnias.duannianc3.com
-ksqfwxu.cn
-ksr.juuhe.com
 ksrsy.com
-kssolo.com
-ksss3482.ppdzl.cn
 kstj.baidu.com
-kszvmqo.cn
-kszxqq.com
 kt220.com
 ktdlsb.com
-ktgpgoa.top
-ktienld.top
-ktivn.uranus.sogou.com
-ktunions.com
-ktv0311.com
-ktx769.cc
 ku63.com
 ku9377.com
-kuaigao.rrsdl.com
-kuaikaiapp.com
 kuaikan.netmon.360safe.com
-kuaipai666.cn
 kuais.mryhq1.cn
 kuaishou-mipdx.cn.miaozhen.com
 kuaishou.httpdns.pro
 kuaizip.com
-kualianyingxiao.cn
-kuankuosan.net
 kuanxin.top
-kudifish.com
 kuguopush.com
 kuiniuca.com
-kuiv.cn
 kukudm.com/mg/show2.js
 kukulm.com
 kumihua.com
-kunzhang.name
-kuresdd.top
-kuwoyy.com
-kuxiseng.vip
 kuxkddg.cn
 kuyic.m.gxwztv.com
 kuyin123.com
 kuzai.cooguo.com
 kv8899.com
-kvsqa.xyz
 kvwssal.icu
-kw.ra.icast.cn
 kwc.kbuu217.cc
-kwcmrfb.cn
 kwdgudw.cn
 kwmsg.kuwo.cn
-kwo-0115.cc
 kwpush.kuwo.cn
 kwurl.ucweb.com
 kwyw3fg6o.com
-kxcp365.com
 kxlogo.knet.cn
-kxm1b0u.com
 kxmav2.com
-kxrxh.com
 ky308989.vip
 ky6895.com
 ky77572373.vip
 kyad88.com
 kydb.xyz
-kyplpw.com
-kyq3hky.icu
 kyq3xch.icu
-kytesconge.com
-kyxw9itc.xyz
-kyxw9itv.club
 kyy-dl.dzhread.cn
-kyzhecmvpiaw.com
 kyzx.xyZ
-kzaawga.icu
 kzchyhr.cn
-kzgmpu.com
-kzjkexn.cn
-kzuxlydg.icu
 l-rcd.iqiyi.com
 l.adiers.com
 l.betrad.com
 l.glrcy.cn
-l.infwd.xyz
-l.minisplat.cn
-l.mnjkw.cn
 l.playlustofus.com
 l.pnsblw.cn
 l.qq.com
@@ -23671,62 +22557,31 @@ l.ykimg.com
 l1.soarfi.cn
 l2.l.qq.com
 l2.soarfi.cn
-l23jhjfasd.xyz
 l3hidpw44bvj-1321608654.cos.ap-chengdu.myqcloud.com
-l3r6p0d5.com
-l4efwdtg.icu
 l6.fancyapi.com
 l7n5uc7at.com
-l80ays.com
-l9bdhcgihw.neihanw.com
 laawmmy.cn
-labs.ra.icast.cn
-laifupal.com
-laigame7.com
 laink.xyz
 laipeitu.com
-laiququan.com
-lait.a21l.top
-lajizhan.org
-lakefish.xyz
 lakjdskls.zhdchb.com
-lalabaos1022.top
-lalabaos1026.top
-lalanuz.cn
-lalaping.com
-laljjn.xyz
 lambda.raidrive.com
-lamkghx.icu
-lan.btwan5.com
-landing.gdtimg.com
-langchars.com
-langjiyisheng.com
 lanmeifeel.xyz
 lanmeiyu.work
 lansha.tv
-lanver.fun
 lanxiangji.com
 laoqu123.com
-larbcc.xyz
-lashou1000.com
 last30geng20.top
 laughcloth.com
 launcher.smart-tv.cn
 launcherimg.smart-tv.cn
 launches.appsflyer.com
 launches.appsflyersdk.com
-launchingonsetwhirlwind.com
 lb.gtimg.com
 lb.l.qq.com
-lb.statsevent.com
-lb5o9.com
 lban.spdb.com.cn
-lbnqnp.xyz
-lbprjdi.cn
 lbr3rnhge.com
 lbs.netease.im
 lbszb.tongbu.com
-lc-push.zhihu.com
 lc.getui.com
 lc.jiathis.com
 lccfjszp.cn
@@ -23736,38 +22591,22 @@ lcs-robs.adobe.io
 lcs.baidu.com
 lcs.dev.surepush.cn
 lcsdk.3g.qq.com
-ld.kuaigames.com
 ld.mediaget.com
-ldjhlqr.cn
 ldpgl.code.mytanwan.com
 lds.lenovomm.com
 lds.zui.com
 lduhtrp.net
-ldxinb.xyz
-ldy.350.com
-ldy.adqku.cn
-ldy.szklsx.com
-le4le.com
 leadbolt.net
 leadboltads.net
 leadboltapps.net
 leadboltmobile.net
-leadc4.icu
-leadc6.icu
 leadc7.icu
 leads.baidu.com
 leads.oceanengine.com
-ledaren.cn
-ledni.xyz
 ledou.dl.uu.cc
-leeuvl.cn
 leeyuoxs.com
-legdeh.fun
-legopq.site
 legozu.com
 leibish.com
-leirsw.com
-lekkrrlel.com
 lele999.com
 lemon.gameley.com
 lendc.xyz
@@ -23776,10 +22615,6 @@ lens.zhihu.com
 lenzmx.com
 leslfm.top
 lesson99.com
-lessplay.com
-lestv1.icu
-lestv10.icu
-lestv7.icu
 letv.irs01.com
 lewenma.com/js/read.js
 leyad.cn
@@ -23787,9 +22622,7 @@ leyu7628.com
 leyuty.io
 leyuty76.com
 leyuty77.com
-lezbrja.cn
 lezhutv.com/static/jquerys.js
-leztc.com
 lf*-ad-union-sdk.pglstatp-toutiao.com
 lf-cdn-tos.bytescm.com
 lf-event-manager.oceanengine.com
@@ -23819,44 +22652,26 @@ lf9-app-pkg-sign.bytesmanager.com
 lf9-cdn-tos.bytegecko.com
 lf9-orange.byteorge.com
 lf9-sf-be-pack-sign.pglstatp-toutiao.com
-lfbz317s.icu
 lfffzv.xyz
 lfjtiuy.cn
-lflili.com
 lflmdm.com
 lftxali.fancyapi.com
-lfyuanai.com
-lfzk2cp.icu
 lg2.jointreport-switch.com
 lg4.jointreport-switch.com
-lganilgll.cyou
-lgecqrb.com
-lgjygg.com
-lgoewtd.icu
-lgohse.fun
-lgoseh.fun
-lguaud.icu
 lgygy.cn
 lh3.googleadsserving.cn
-lhafy.com
-lhdlbp.xyz
 lhengilin.com
 lhgwcvw.cn
 lhgzfet8n.com
-lhiefl.com
 lhippac.cn
-lhotajl.icu
 lhp.map.qq.com
-lhusy.com
 lhy1.xyz
-li.anyysz.com
 liadm.com
 liangao.com
 liangziweixg.com
 lianliyuntools.com
 lianmeng.xgxhy.com
 lianmengapi.snssdk.com
-liates.top
 lib.haotv8.com
 liba.haotv8.com
 libs.tvmao.cn
@@ -23870,52 +22685,33 @@ liebaovip.com
 life-service-open.zijieapi.com
 life.e0575.com
 life.imagepix.org
-lifyeldl.top
-lightson.vpsboard.com
-lihong.ltd
 liitwrz.icu
-lijie.in
 lijit.com
-lijunkai.com
-likdie.com
 like33.maodunqb.com
 limbecculvers.com
 lindawei.cn
-line.txwlwwvvimg.com
 line1-log.biligame.net
 line3-adscore-api.biligame.net
 linezing.com
-lingcde.cn
-lingdian98.com
 lingdong.biz.weibo.com
-lingke05.top
 lingsiqiwu.com
 lingting.xin
 lingyuert.xyz
-link.jzzxapp.cn
 link.meumulti.com.br
-linkbide.com
 linking-data-drcn.hispace.dbankcloud.cn
 linkpage.cn
 links.services.disqus.com
 linrol.cn
 linuozhiyao.xyz
 linyao.dxsdb.com
-linyongming.top
-lishuaibin.cn
-lishuanghao.com
 list-manage.com
 listenother.com
-listlog.baofeng.net
 litchiads.com
 lite.a.market.xiaomi.com
 littlecdn.com
 liugaohao.com
 liuliguo.com
-liuyimin5.cn
-liuyingtv.com/common/api_getAcode.php
 live-api.hktvmall.com
-live.tvpot.daum.net
 live13.socket.tw
 live19.socket.tw
 live22.socket.tw
@@ -23927,7 +22723,6 @@ liveadvert.com
 liveats-vod.video.iqiyi.com
 liveats-vod.video.ptqy.gitv.tv
 livec.l.qq.com
-livehapp.com
 livem.l.qq.com
 livemonitor.huan.tv
 livemz.com
@@ -23939,93 +22734,54 @@ lives.l.cp81.ott.cibntv.net
 lives.l.ott.video.qq.com
 lives.l.qq.com
 lives.l.qq.com/livemsg?&ad_type=*
-liveupdate.mac.sandai.net
 livew.l.qq.com
 livewebbs2pcdn.msstatic.com
-livingshonghealth.com
 liwbei.cn
 liwed.xyz
 liweidianqi.com/a*.js
-lixianghaodian.com
 lixiangmo.com
-lixiaodongcy.com
 liz04.com
-lizehuandian.top
 lj1717.top
 lj36666.shop
 lj76669.icu
-ljarfvg.cn
 ljrtb.cn
-lkancklanklcav.com
 lkdgip.xyz
 lkf1.m.sanhao3.com
 lkmhn.com
-lknhrnd.com
-lknlkndasda.top
-lknnbd.xyz
 lkpmprksau.com
 lkpseyc3d.com
-lksogc.mon982.vip
-ll.a.hulu.com
 ll.axyim.cn
 ll.gxsky.com
-ll.hudong.com
 ll.songlaoban.cn
 ll38.com
 ll4d0puaa2.com
 llaxl.com
 llc9tfy4r.com
-llksja.com
 llpstudy.top
-llpuhx.xyz
-llroax.cn
 lm.dawenxue.org
 lm.licenses.adobe.com
-lm.souid.com
-lm.xiashu.la
 lm10111.jtrincc.cn
-lm22.top
-lm335.com
-lm336.com
-lm343.com
-lm553.com
 lm661.com
-lm663.com
-lm665.com
-lm811.com
 lm832.com
 lm865.com
 lm882.com
-lm995.com
 lmbsy.qq.com
 lmiztedlywkm.freshmh.top
 lml.jfjsp.com
 lmlmvip.com
-lmnpd.xyz
 lmtjapi.com
-lmwap.awtks.com
-lmx7.com
-lmxxxz.com
-lnaevr.fun
-lndjj.com
 lng.xiaohongshu.com
-lni8ivfm.dzxxtdub.com
 lnk0.com
 lnk8.cn
 lnk8z.com
-lnr2.com
-lnzjlr.xyz
 load.gtm.maxgenomicproducts.com
 load77.exelator.com
 loading-cmp.hismarttv.com
 loading.baofeng5.baofeng.net
 loadm.exelator.com
-loandatec.com
 loanlink.cn
 loansdk.com
-lobmuc.cn
 local.info.g9hc4.cn
-localnetwork.uop
 localytics.com
 locdrop.query.yahoo.com
 locmodel.com
@@ -24062,7 +22818,6 @@ log-yex.youdao.com
 log.8zhuayu.cc
 log.ad.xiaomi.com
 log.aispeech.com
-log.aliyuncs.com
 log.amemv.com
 log.appstore3.huan.tv
 log.avlyun.com
@@ -24080,7 +22835,6 @@ log.isnssdk.com
 log.jd.com
 log.kuwo.cn
 log.m.sm.cn
-log.mgtv.com
 log.mix.sina.com.cn
 log.mmstat.com
 log.music.baidu.com
@@ -24100,13 +22854,11 @@ log.tpns.tencent.com
 log.umsns.com
 log.v2.hunantv.com
 log.vcgame.cn
-log.vdisk.cn
 log.web.kugou.com
 log.wtlogin.qq.com
 log.ycapp.yiche.com
 log.yex.youdao.com
 log.zijieapi.com
-log.zongheng.com
 log0-applog-lq.fqnovel.com
 log0-misc-alinc2.amemv.com
 log0-misc-hl.amemv.com
@@ -27716,6 +26468,7 @@ rpt.anchorfree.net
 rpt.gdt.qq.com
 rptdata.wb.qq.com
 rpyor0k.xyz
+rqauqnr.com
 rqgsf.com
 rqxtbr.xyz
 rr.knet.cn
@@ -29498,7 +28251,6 @@ telstra.imrworldwide.com
 temai.snssdk.com
 temai.taobao.com
 temp.163.com
-templates_pc/default/scripts/chapter_bottom.js
 ten.sngapm.qq.com
 tencent-dtv.m.cn.miaozhen.com
 tencent.xn--io0a7i
@@ -31610,7 +30362,6 @@ xiaoluoyl.com
 xiaomi-dtv.m.cn.miaozhen.com
 xiaomifood.cn
 xiaomiir.yaokantv.com
-xiaoqiang
 xiaoqurong.com
 xiaorongyan.com
 xiaoshuo.km.com
@@ -31726,7 +30477,6 @@ xmsqz.com
 xmxupz.xyz
 xmywlyh.cn
 xn--*.x1abo.com
-xn--*.xn--fiqs8s:
 xn--2qu92fhtxsxexqab.xn--fiqs8s
 xn--2qux23c9ziyrq.club
 xn--2qux23c9ziyrq.plus
@@ -31838,6 +30588,7 @@ xukang09.cn
 xukou.net
 xul478.com
 xulizui6.com
+xunlaot.com
 xunzz198.com
 xurongwl.com
 xutmnla.cn
@@ -32752,5 +31503,3 @@ zzycj.com
 zzz7.52896368.com
 zzztl.com
 zzzzz4.52896368.com
-‖*.chat.bilibili.com
-﻿
