@@ -1,8 +1,8 @@
 ! ==============================================
 ! Homepage: https://github.com/qq5460168/AD886
-! Last Updated: 2027-01-01 18:22:58（北京时间）
+! Last Updated: 2027-01-02 03:19:04（北京时间）
 ! Title: 酷安广告规则
-! Total count: 31593
+! Total count: 31372
 ! by: 酷安@那个谁520
 ! 📋 规则来源：5460
 ! 📋 规则来源：AdRules DNS Filter
@@ -542,7 +542,6 @@
 0.0.0.0 ad.igaworks.com
 0.0.0.0 ad.intl.xiaomi.com
 0.0.0.0 ad.iot.360.cn
-0.0.0.0 ad.jamster.co.uk
 0.0.0.0 ad.jia.360.cn
 0.0.0.0 ad.k.21cn.com
 0.0.0.0 ad.life.360.cn
@@ -569,7 +568,6 @@
 0.0.0.0 ad.seeyouyima.com
 0.0.0.0 ad.shunchangzhixing.com
 0.0.0.0 ad.sinovision.net
-0.0.0.0 ad.sooplive.co.kr
 0.0.0.0 ad.tagtoo.co
 0.0.0.0 ad.tencentmusic.com
 0.0.0.0 ad.thsi.cn
@@ -598,7 +596,6 @@
 0.0.0.0 adapi.pandabus.cn
 0.0.0.0 adapi.shouji.360.cn
 0.0.0.0 adapi.yynetwk.com
-0.0.0.0 adasad.myweb.hinet.net
 0.0.0.0 adash-emas.cn-hangzhou.aliyuncs.com
 0.0.0.0 adash.m.taobao.com
 0.0.0.0 adashbc.m.taobao.com
@@ -640,8 +637,6 @@
 0.0.0.0 adfuture.cn
 0.0.0.0 adgeo.163.com
 0.0.0.0 adim.pinduoduo.com
-0.0.0.0 adimage.bwton.com
-0.0.0.0 adimages.sina.com.hk
 0.0.0.0 adimg.deviantart.net
 0.0.0.0 adimg.mobile.sina.cn
 0.0.0.0 adimg.uve.weibo.com
@@ -753,7 +748,6 @@
 0.0.0.0 ads.service.kugou.com
 0.0.0.0 ads.sina.com
 0.0.0.0 ads.snapchat.com
-0.0.0.0 ads.sooplive.co.kr
 0.0.0.0 ads.spotify.com
 0.0.0.0 ads.stickyadstv.com
 0.0.0.0 ads.taboola.com
@@ -940,7 +934,6 @@
 0.0.0.0 adx.maplehaze.cn
 0.0.0.0 adx.rrt365.com
 0.0.0.0 adx.sogaha.cn
-0.0.0.0 adx.sooplive.co.kr
 0.0.0.0 adx.xiaodutv.com
 0.0.0.0 adx.yiche.com
 0.0.0.0 adx.zuoyebang.com
@@ -5522,16 +5515,12 @@
 127.0.0.1 ad.huajiao.com
 127.0.0.1 ad.huazirc.com
 127.0.0.1 ad.iot.360.cn  #360智慧生活
-127.0.0.1 ad.jamba.net
-127.0.0.1 ad.jamster.co.uk
 127.0.0.1 ad.jia.360.cn  #360摄像机
-127.0.0.1 ad.lflucky.com
 127.0.0.1 ad.life.360.cn  #360儿童卫士开屏
 127.0.0.1 ad.lofter.com
 127.0.0.1 ad.lovefree.cc
 127.0.0.1 ad.m.iqiyi.com
 127.0.0.1 ad.mail.ru
-127.0.0.1 ad.mail.sohu.com
 127.0.0.1 ad.maoyan.com  #猫眼(购票)
 127.0.0.1 ad.mcloud.139.com  #移动云盘
 127.0.0.1 ad.mh.163.com
@@ -5539,9 +5528,7 @@
 127.0.0.1 ad.mobile.youku.com
 127.0.0.1 ad.obuy.tw
 127.0.0.1 ad.oceanengine.com
-127.0.0.1 ad.open.jiguang.cn
 127.0.0.1 ad.partner.gifshow.com
-127.0.0.1 ad.player.baidu.com
 127.0.0.1 ad.qingting.fm
 127.0.0.1 ad.samsungadhub.com
 127.0.0.1 ad.seeyouyima.com
@@ -5557,17 +5544,13 @@
 127.0.0.1 ad.v3mh.com
 127.0.0.1 ad.weibo.com
 127.0.0.1 ad.weixin.qq.com
-127.0.0.1 ad.wx.com
 127.0.0.1 ad.xhey.top  #今日水印相机
-127.0.0.1 ad.xiaomi.com
 127.0.0.1 ad.xiaotucc.com  #小兔充充
 127.0.0.1 ad.ximalaya.com
 127.0.0.1 ad.yicai.com  #第一财经
 127.0.0.1 ad.ysepay.com  #银盛通
-127.0.0.1 ad.zhangyue.com
 127.0.0.1 ad.zhuanzhuan.com  #转转用
 127.0.0.1 ad.zijieapi.com
-127.0.0.1 ad1.xiaomi.com
 127.0.0.1 ad2.apx.appier.net
 127.0.0.1 ad2.gridsumdissector.com
 127.0.0.1 ada.baidu.com  #竞价推广？
@@ -5575,8 +5558,6 @@
 127.0.0.1 adapi.pandabus.cn
 127.0.0.1 adash-emas.cn-hangzhou.aliyuncs.com
 127.0.0.1 adash.m.taobao.com
-127.0.0.1 adash.man.aliyuncs.com
-127.0.0.1 adash.man.aliyuncs.com  #阿里云-用户行为分析隐私上报
 127.0.0.1 adashbc.m.taobao.com
 127.0.0.1 adashbc.ut.taobao.com
 127.0.0.1 adashx.m.taobao.com
@@ -5590,7 +5571,6 @@
 127.0.0.1 adbehavior.ximalaya.com
 127.0.0.1 adbehaviorhera.ximalaya.com
 127.0.0.1 adbox.sina.com.cn
-127.0.0.1 adbrand.byteimg.com
 127.0.0.1 adc.hpplay.cn
 127.0.0.1 adc3-launch.adcolony.com
 127.0.0.1 adcdn.hpplay.cn
@@ -5601,20 +5581,16 @@
 127.0.0.1 adcs-ue.myappsget.com
 127.0.0.1 adcs.rqmob.com
 127.0.0.1 adctl.admobile.top
-127.0.0.1 addrlist.sms.mob.com
 127.0.0.1 ade.googlesyndication.com
 127.0.0.1 adeng.hpplay.cn
 127.0.0.1 adfile.caixin.com
 127.0.0.1 adfilter.imtt.qq.com
 127.0.0.1 adgeo.163.com
 127.0.0.1 adim.pinduoduo.com
-127.0.0.1 adimage.bwton.com  #八维通
 127.0.0.1 adimg.uve.weibo.com
-127.0.0.1 adinfo.ra1.xlmc.sec.miui.com
 127.0.0.1 adktracking-1671721947.eu-west-3.elb.amazonaws.com
 127.0.0.1 adlaunch.moji.com
 127.0.0.1 adlaunch.qtfm.cn
-127.0.0.1 adlog.flurry.com
 127.0.0.1 adlog.tagtic.cn
 127.0.0.1 adlog.vivo.com.cn
 127.0.0.1 adls.suning.com  #苏宁未知
@@ -5630,14 +5606,11 @@
 127.0.0.1 admarvel.s3.amazonaws.com
 127.0.0.1 admaster-public.51downapp.cn
 127.0.0.1 admgr.qingting.fm
-127.0.0.1 admimage.biz.weibo.com
-127.0.0.1 admin.baihemob.com
 127.0.0.1 admin.jpush.cn
 127.0.0.1 admonitor-feedback.cn-hangzhou.log.aliyuncs.com  #从菜鸟
 127.0.0.1 admonitor-lite.miaozhen.com
 127.0.0.1 admonitor.miaozhen.com
 127.0.0.1 admusicpic.music.126.net
-127.0.0.1 adn-tktracking-virginia-621472495.us-east-1.elb.amazonaws.com
 127.0.0.1 adn.1rtb.com
 127.0.0.1 adn.insight.ucweb.com
 127.0.0.1 adn.tapapis.cn
@@ -5648,13 +5621,10 @@
 127.0.0.1 adproxy.autohome.com.cn
 127.0.0.1 adrdir.qq.com
 127.0.0.1 adreq.vivo.com.cn
-127.0.0.1 ads-816899299.ap-southeast-1.elb.amazonaws.com
 127.0.0.1 ads-api-new-2052271615.ap-northeast-1.elb.amazonaws.com
 127.0.0.1 ads-api.twitter.com
 127.0.0.1 ads-api.x.com
-127.0.0.1 ads-b-480313385.us-west-1.elb.amazonaws.com
 127.0.0.1 ads-bidder-api.twitter.com
-127.0.0.1 ads-c-1854119718.us-west-1.elb.amazonaws.com
 127.0.0.1 ads-drcn.platform.hihonorcloud.com
 127.0.0.1 ads-drcn.platform.hihonorcloud.com  #华为云的
 127.0.0.1 ads-img-al.xhscdn.com
@@ -5678,25 +5648,19 @@
 127.0.0.1 ads.aplus.pptv.com
 127.0.0.1 ads.aralego.com
 127.0.0.1 ads.betweendigital.com
-127.0.0.1 ads.bssdl.kugou.com
 127.0.0.1 ads.cxwlad.com  #畅行未来
 127.0.0.1 ads.data.pplive.com
 127.0.0.1 ads.eu.msn.com
 127.0.0.1 ads.fetnet.net
 127.0.0.1 ads.flurry.com
 127.0.0.1 ads.google.com
-127.0.0.1 ads.heytapmobi.com
 127.0.0.1 ads.icloseli.cn
 127.0.0.1 ads.ign.com
-127.0.0.1 ads.inmobi.cn
 127.0.0.1 ads.inmobi.com
 127.0.0.1 ads.ishansong.com  #闪送(没发现开屏广告所以不知道是不是开屏)
 127.0.0.1 ads.msn.com
 127.0.0.1 ads.mykudou.com
-127.0.0.1 ads.ninemsn.com.au
 127.0.0.1 ads.oneway.mobi
-127.0.0.1 ads.oway.mobi
-127.0.0.1 ads.prd.ie.internal.unity3d.com
 127.0.0.1 ads.privacy.qq.com
 127.0.0.1 ads.pubmatic.com
 127.0.0.1 ads.samsungads.com
@@ -5714,16 +5678,13 @@
 127.0.0.1 ads.voiceads.cn
 127.0.0.1 ads.x.com
 127.0.0.1 ads.yahoo.com
-127.0.0.1 ads.yap.yahoo.com
 127.0.0.1 ads.yieldmo.com
 127.0.0.1 ads.youtube.com
 127.0.0.1 ads.zaobao.com #(新加坡)联合早报
 127.0.0.1 ads.zhinengxiyifang.cn
 127.0.0.1 ads.zijieapi.com
 127.0.0.1 ads1.msads.net
-127.0.0.1 ads1.msn.com
 127.0.0.1 ads2.msads.net
-127.0.0.1 ads2.msn.com
 127.0.0.1 ads3-normal-hl.zijieapi.com
 127.0.0.1 ads3-normal-lf.zijieapi.com
 127.0.0.1 ads3-normal-lq.zijieapi.com
@@ -5741,11 +5702,9 @@
 127.0.0.1 adse.wsa.ximalaya.com
 127.0.0.1 adse.ximalaya.com
 127.0.0.1 adsehera.ximalaya.com
-127.0.0.1 adsence.sogou.com
 127.0.0.1 adsense.google.com
 127.0.0.1 adsense.html5.qq.com
 127.0.0.1 adserver-1277986481.ap-northeast-1.elb.amazonaws.com
-127.0.0.1 adserver-2084671375.us-east-1.elb.amazonaws.com
 127.0.0.1 adserver-vpc-alb-0-2072243822.us-east-1.elb.amazonaws.com
 127.0.0.1 adserver-vpc-alb-0-2075095491.us-west-2.elb.amazonaws.com
 127.0.0.1 adserver-vpc-alb-1-2048135467.us-east-1.elb.amazonaws.com
@@ -5754,7 +5713,6 @@
 127.0.0.1 adserver-vpc-alb-2-553366957.us-west-2.elb.amazonaws.com
 127.0.0.1 adserver-vpc-alb-3-578630024.us-west-2.elb.amazonaws.com
 127.0.0.1 adserver.shadow.snapads.com
-127.0.0.1 adserver.snapads.com
 127.0.0.1 adserver.unityads.unity3d.com
 127.0.0.1 adserver.yahoo.com
 127.0.0.1 adservice.google.ca
@@ -5785,7 +5743,6 @@
 127.0.0.1 adservice.google.vg
 127.0.0.1 adservice.kugou.com
 127.0.0.1 adservice.sigmob.cn
-127.0.0.1 adserviceretry.kglink.cn  #开屏广告？抓包到好多splash字符，测试。
 127.0.0.1 adserviceretry.kugou.com
 127.0.0.1 adservingvpc-1239633584.eu-west-1.elb.amazonaws.com
 127.0.0.1 adsfile.bssdlbig.kugou.com  #首页顶部横幅、编辑精选、我的顶部横幅图
@@ -5798,13 +5755,10 @@
 127.0.0.1 adshare.toutiao.com
 127.0.0.1 adshow.58.com
 127.0.0.1 adshows.21cn.com  #天翼云盘抓出来的，有他没他都不影响开屏、弹窗广告
-127.0.0.1 adsk-pnxproxy-prd-1753980530.us-east-1.elb.amazonaws.com
-127.0.0.1 adslot.uc.cn
 127.0.0.1 adsmartget.guangtuikeji.com
 127.0.0.1 adsmartgetbes.pinyuconn.cn
 127.0.0.1 adsmind.apdcdn.tc.qq.com
 127.0.0.1 adsmind.gdtimg.com
-127.0.0.1 adsmind.tc.qq.com
 127.0.0.1 adsmind.ugdtimg.com
 127.0.0.1 adsolution.imtt.qq.com
 127.0.0.1 adsoss.zhinengxiyifang.cn
@@ -5814,7 +5768,6 @@
 127.0.0.1 adss.video.qq.com
 127.0.0.1 adstage.sigmob.cn
 127.0.0.1 adstat.izuiyou.com  #皮皮虾
-127.0.0.1 adstatic.peopleapp.com #人民日报
 127.0.0.1 adstatis.99jiasu.com
 127.0.0.1 adstats.tencentmusic.com
 127.0.0.1 adstextview.qq.com
@@ -5824,18 +5777,15 @@
 127.0.0.1 adsview.qq.com
 127.0.0.1 adsview2.qq.com
 127.0.0.1 adsx.unityads.unity3d.com
-127.0.0.1 adsyndication.msn.com
 127.0.0.1 adsys.sinovision.net
 127.0.0.1 adt.cpatrk.net
 127.0.0.1 adt.shuzilm.cn
 127.0.0.1 adt.xdrig.com
-127.0.0.1 adtag.primetime.adobe.com
 127.0.0.1 adtrack.e.kuaishou.com
 127.0.0.1 adtrack.quark.cn
 127.0.0.1 adtrack.ucweb.com
 127.0.0.1 adtracker.adfunlink.com
 127.0.0.1 adtracker.medproad.com
-127.0.0.1 adttrackingprd.hwwt8.com
 127.0.0.1 adui.tg.meitu.com  #美颜相机
 127.0.0.1 adukwai.com
 127.0.0.1 adv-sv-show.focus.cn
@@ -5859,19 +5809,16 @@
 127.0.0.1 adx-cn-req.anythinktech.com
 127.0.0.1 adx-cn.anythinktech.com
 127.0.0.1 adx-data.yfanads.com  #酷友说是作业精灵的、步道乐跑的
-127.0.0.1 adx-event.ad.jiguang.cn
 127.0.0.1 adx-fb.wandoujia.com  #未知。
 127.0.0.1 adx-open-service.youku.com
 127.0.0.1 adx-os.toponadss.com
 127.0.0.1 adx-saas.advlion.com
-127.0.0.1 adx-tk.rayjump.com
 127.0.0.1 adx-track.domob.cn
 127.0.0.1 adx.ads.heytapmobi.com  #据说是浏览器下载推荐
 127.0.0.1 adx.ads.oppomobile.com
 127.0.0.1 adx.ads.vungle.com
 127.0.0.1 adx.adubest.com
 127.0.0.1 adx.anythinktech.com
-127.0.0.1 adx.apiok.net
 127.0.0.1 adx.babytree.com
 127.0.0.1 adx.g.doubleclick.net
 127.0.0.1 adx.halomobi.com  #嗨量科技
@@ -14948,12 +14895,8 @@ ad.intl.xiaomi.com
 ad.iot.360.cn
 ad.ipadview.com
 ad.iqiyi.com
-ad.jamba.net
-ad.jamster.co.uk
-ad.jamster.com
 ad.jia.360.cn
 ad.jiemian.com
-ad.jsnbrynb.com
 ad.jxnews.com.cn
 ad.k.21cn.com
 ad.k98y.cn
@@ -14968,11 +14911,9 @@ ad.life.360.cn
 ad.linksynergy.com
 ad.livere.co.kr
 ad.lovefree.cc
-ad.lqalm.com
 ad.lyricswire.com
 ad.m.iqiyi.com
 ad.mail.ru
-ad.mail.sohu.com
 ad.mangareader.net
 ad.maoyan.com
 ad.mazc.org
@@ -14981,136 +14922,88 @@ ad.mediabong.net
 ad.mesomorphosis.com
 ad.mi.com
 ad.midongtech.com
-ad.mnt123.com
 ad.mobile.youku.com
 ad.molitv.cn
 ad.naver.com
 ad.nbxskeji.com
 ad.netowl.jp
-ad.newegg.com
 ad.obuy.tw
 ad.oceanengine.com
 ad.oceanengine.com.queniukw.com
 ad.oceanengine.com.w.cdngslb.com
-ad.openmultimedia.biz
 ad.outsidehub.com
 ad.pandora.tv
 ad.partner.gifshow.com
-ad.pchome.com.tw
 ad.pickple.net
-ad.pixnet.in
 ad.pixnet.net
-ad.player.baidu.com
 ad.pornimg.xyz
 ad.propellerads.com
-ad.proxy.sh
 ad.qingcigame.com
 ad.qingting.fm
 ad.qq.com
-ad.r.worldssl.net
-ad.rambler.ru
 ad.reachlocal.com
-ad.rednet.cn
-ad.reklamport.com
 ad.richmob.cn
 ad.scdn.io
 ad.search.ch
 ad.seeyouyima.com
-ad.sensismediasmart.com.au
-ad.services.distractify.com
 ad.shenshiads.com
 ad.shunchangzhixing.com
 ad.shuoshuomi.com
 ad.sina.com.cn
 ad.sinovision.net
 ad.sitemaji.com
-ad.slutload.com
 ad.smaato.net
 ad.smartclip.net
 ad.sohu.com
 ad.soulapp.cn
-ad.spielothek.so
-ad.spreaker.com
-ad.stsywl.com
 ad.t.qq.com
 ad.tatatimes.com
 ad.tencentmusic.com
-ad.thepaper.cn
 ad.thisav.com
 ad.thsi.cn
 ad.tianmu.mobi
 ad.tk.cn
 ad.toutiao.com
-ad.track.66mobi.com
 ad.turn.com
 ad.unimhk.com
 ad.us.sinaimg.cn
-ad.userporn.com
 ad.v3mh.com
 ad.v6.kuaishou.cn
-ad.vidaroo.com
 ad.video.51togic.com
-ad.voiceads.cn
 ad.vryeye.com
-ad.walkgame.com
-ad.wamxb.info
 ad.wang502.com
-ad.wappalyzer.com
 ad.weibo.com
 ad.weixin.qq.com
-ad.winningpartner.com
 ad.winrar.com.cn
-ad.wretch.cc
-ad.wtzw.com
-ad.wx.com
-ad.wx.com:12638
 ad.xhey.top
 ad.xiaohongshu.com
-ad.xiaomi.com
 ad.ximalaya.com
 ad.xmmnsd.com
 ad.xmmnsl.com
 ad.xmovies8.ru
 ad.xunkids.com
-ad.xxguan.cn
 ad.yeshitv.com
 ad.yieldlab.net
-ad.yixin.im
 ad.ylunion.com
 ad.youku.com
 ad.zanox.com
-ad.zdworks.com
-ad.zhangyue.com
-ad.zhidian3g.cn
 ad.zhuanzhuan.com
 ad.zijieapi.com
 ad.zuimeitianqi.com
 ad0.bigmir.net
-ad000000.com
 ad1.bigmir.net
-ad1.greedland.net
-ad1.nend.net
-ad1.netshelter.net
 ad1.p5w.net
-ad1.udn.com
-ad1.xiaomi.com
 ad1.yangjinyou.com
-ad2.nend.net
-ad2.udn.com
 ad2.yam.com
 ad2.yangjinyou.com
-ad2023.site
-ad3.udn.com
 ad4.bigmir.net
 ad4.sina.com.cn
-ad4.udn.com
 ad4game.com
 ad5.bigmir.net
 ad5lm.net
 ad6.bigmir.net
 ad7.bigmir.net
 ad7.com
-ad7.tagphi.net
 ad8.adfarm1.adition.com
 ad9377.com
 ada.baidu.com
@@ -15119,14 +15012,11 @@ adadmin.house365.com
 adadvisor.net
 adap.tv
 adapi.izuiyou.com
-adapi.lenovogame.com
 adapi.shouji.360.cn
 adapi.yynetwk.com
-adasad.myweb.hinet.net
 adash-c.ut.taobao.com
 adash-emas.cn-hangzhou.aliyuncs.com
 adash.m.taobao.com
-adash.man.aliyuncs.com
 adashbc.m.taobao.com
 adashbc.ut.taobao.com
 adashx.m.taobao.com
@@ -15145,26 +15035,20 @@ adashx4yt.m.taobao.com
 adashxgc.ut.taobao.com
 adasiatagmanager.appspot.com
 adavideo.baidu.com
-adayvquq.cn
 adbana.com
 adbehavior.ximalaya.com
 adbehaviorhera.ximalaya.com
-adbeuch.cn
 adbiding.com
 adblock-tester.com/banners/$domain=adblock-tester.com
 adbot.tw
 adbox.sina.com.cn
 adbsdk.flyermobi.com
-adbtwyxl96.fun
-adbuyer3.lycos.com
 adbxb.com
 adc.hpplay.cn
 adc3-launch.adcolony.com
 adcanvas.com
 adcast.deviantart.com
-adcast.fblife.com
 adccoo.cn
-adcd7.com
 adcdn*.tencentmusic.com
 adcdn.goo.ne.jp
 adcdn.holmesmind.com
@@ -15172,33 +15056,22 @@ adcdn.hpplay.cn
 adcdn.tencentmusic.com
 adcdn6.tencentmusic.com
 adchina.com
-adcitrus.com
-adcl.pchome.com.tw
 adclick.g.doublecklick.net
 adclick.g.doubleclick.net
 adclick.tencentmusic.com
-adclient.uimserv.net
-adclock.zdworks.com
 adcloud.jp
 adcolony.cn
 adcolony.com
 adcome.cn
 adcore.lenovomm.com
-adcount.yoka.com
 adcr.naver.com
-adcr77.com
 adcreative.naver.com
 adcs-ap.myappsget.com
 adcs-ue.myappsget.com
-add.bugun.com.tr
 add.dz19.net
-add.freeimg8.com
 add.mmyuer.com
 addata.jd.com
-addata.ku6.com
-addictedwonder.com
 addirector.vindicosuite.com
-addl.easetuner.com
 adds.weatherology.com
 addthis.com
 addthis.com/live/
@@ -15212,16 +15085,10 @@ adeventtracker.spotify.com
 adexp.chinaliftoff.io
 adexp.liftoff.io
 adexpo.tencentmusic.com
-adexprt.com
 adextra.51wnl-cq.com
-adf.dahe.cn
-adfarm.mediaplex.com
-adfile.wifi8.com
 adfilter.imtt.qq.com
 adform.net
 adfox.yandex.ru
-adfront.auction.co.kr
-adfsda005.xyz
 adfstat.yandex.ru
 adfurikun.jp
 adfuture.cn
@@ -15230,63 +15097,45 @@ adgeo.163.com
 adguanggao.eee114.com
 adhai.com
 adhdsb.cn
-adhome.1fangchan.com
 adhouyi.com
 adi.bigmir.net
 adi.cnool.net
 adi2007.cnool.net
 adim.pinduoduo.com
-adimages.go.com
-adimages.sina.com.hk
 adimg.163.com
 adimg.bbcss.com
 adimg.cqnews.net
-adimg.daumcdn.net
 adimg.deviantart.net
 adimg.liba.com
 adimg.mobile.sina.cn
-adimg.qxlsjw.com
 adimg.uimserv.net
 adimg.uve.weibo.com
-adimg.vue.weibo.com
 adimg1.chosun.com
 adimg3.search.naver.net
-adimgs.xici.net
-adimp.excite.co.jp
 adinall.com
 adinf.cp11.ott.cibntv.net
-adinf.voole.com
 adinfo.aol.com
-adinfo.ra1.xlmc.sec.miui.com
 adinfuse.com
 adingo.jp.eimg.jp
 adintl.cn
 adirects.com
 adisaid.cn
-aditibelen.com
 adiu.amap.com
 adjb.5nd.com
 adjust.cn
 adjust.com
 adjust.io
-adk.funshion.com
-adk2.co
 adk2x.com
-adkisdh3897.xyz
 adkmob.com
-adkongjian.com
 adks.hpplay.cn
 adkwai.com
-adlabs-sync.rutarget.ru
 adlaunch.moji.com
 adlaunch.qingting.fm
 adlaunch.qtfm.cn
 adlefee.com
 adlink-api.huan.tv
-adlink.shopsafe.co.nz
 adlive.cn
 adlocus.com
-adlog.flurry.com
 adlog.qingting.fm
 adlog.tagtic.cn
 adlog.vivo.com.cn
@@ -15299,21 +15148,17 @@ adm.cloud.cnfol.com
 adm.easou.com
 adm.funshion.com
 adm.hotjar.com
-adm.icast.cn
 adm.leju.com
 adm.leju.sina.com.cn
 adm.myzaker.com
 adm.xmfish.com
-adm.zbinfo.net
 adm.zhangyuyidong.cn
 adm.zookingsoft.com
 adm0.autoimg.cn
 adm1.autoimg.cn
 adm2.autoimg.cn
 adm3.autoimg.cn
-admaji.com
 admarket.21cn.com
-admarket.mobi
 admarketing.yahoo.net
 admarvel.s3.amazonaws.com
 admaster-public.51downapp.cn
@@ -15323,40 +15168,28 @@ admaster.com.cn
 admatex.cn
 admd.yam.com
 admedia.com
-admeta.vo.llnwd.net
 admgr.qingting.fm
 admhbl.xyz
-admiitad.com
 admin-app.edifier.com
 admin.cooguo.com
-admin.louxia.org
 admin.ninebox.cn
 admin6.com
 admob.com
-admob.xiaomi.com
 admobile.top
 admon.cn
 admonitor-feedback.cn-hangzhou.log.aliyuncs.com
-admonitor.thepaper.cn
 admore.cps.zaibiao.cn
-admtpmp124.com
 admusicpic.music.126.net
 admx.baixing.com
 adn.ebay.com
 adn.insight.ucweb.com
-adnet.sohu.com
 adnetpub.yaolan.com
 adnetstatic.vivo.com.cn
-adnew.wifi8.com
 adnxs.com
-adnyg.com
-adobe-dns-2.adobe.com
-adobe-dns-3.adobe.com
 adobe-dns.adobe.com
 adomv.com
 adopt-sdk.xg.tagtic.cn
 adoptimize.info
-adp.atm.youku.com
 adp.cnool.net
 adp.s8bbs.com
 adp1.cnool.net
@@ -15368,7 +15201,6 @@ adplus.goo.mx
 adplxmd.com
 adpm.app.qq.com
 adpolestar.net
-adpro.cn
 adpro.pro.cn
 adproxy.autohome.com.cn
 adpub.yaolan.com
@@ -15382,11 +15214,9 @@ adreal.cn
 adrecover.com
 adreq.vivo.com.cn
 adres.myaora.net
-adriver-sync.rutarget.ru
 adriver.ru
 adroition.net
 adroll.com
-adrotator.se
 adrs.sdo.com
 adrunnr.com
 ads*-normal*.zijieapi.com
@@ -15399,7 +15229,6 @@ ads-acc.qqbrowser.qq.com
 ads-api-o.api.leiniao.com
 ads-api.tiktok.com
 ads-api.twitter.com
-ads-api.videojj.com
 ads-api.x.com
 ads-bid.leadmoad.com
 ads-bidder-api.twitter.com
@@ -15411,7 +15240,6 @@ ads-drcn.platform.hihonorcloud.com
 ads-img-al.xhscdn.com
 ads-img-bak.xhscdn.com
 ads-img-qc.xhscdn.com
-ads-jssdk.vivo.com.cn
 ads-lb.serving-sys.cn
 ads-marketing-vivofs.vivo.com.cn
 ads-pixiv.net
@@ -15437,14 +15265,12 @@ ads.aplus.pptv.com
 ads.aplusapi.pptv.com
 ads.aralego.com
 ads.auctions.yahoo.com
-ads.aws.viber.com
 ads.betweendigital.com
 ads.bjlxin.cn
 ads.bullionyield.com
 ads.chinaums.com
 ads.chuanmeixing.com
 ads.cup.com.cn
-ads.dailymotion.com
 ads.data.pplive.com
 ads.daydaycook.com.cn
 ads.eu.msn.com
@@ -15457,8 +15283,6 @@ ads.game.iqiyi.com
 ads.games.laohu.com
 ads.google.cn
 ads.google.com
-ads.heytapmobi.com
-ads.heytapmobile.com
 ads.huan.tv
 ads.huantest.com
 ads.huawei.com
@@ -15471,14 +15295,12 @@ ads.lejuliang.cn
 ads.lejuliang.com
 ads.lingyuexiu.cn
 ads.linkedin.com
-ads.log.kafka.top
 ads.midongtech.com
 ads.mojicdn.com
 ads.morefreegame.com
 ads.msn.com
 ads.music.126.net
 ads.oneway.mobi
-ads.oppomobile.com
 ads.pinterest.com
 ads.privacy.qq.com
 ads.pubmatic.com
@@ -15486,7 +15308,6 @@ ads.raidrive.com
 ads.reader.yueyouxs.com
 ads.servebom.com
 ads.service.kugou.com
-ads.serving-sys.cn
 ads.sina.com
 ads.sinaimg.cn
 ads.sohu.com
@@ -15509,7 +15330,6 @@ ads.voiceads.cn
 ads.weilitoutiao.net
 ads.x.com
 ads.yahoo.com
-ads.yap.yahoo.com
 ads.yieldmo.com
 ads.youtube.com
 ads.ysepay.com
@@ -15517,16 +15337,13 @@ ads.zhinengxiyifang.cn
 ads.zijieapi.com
 ads1.lfengmobile.com
 ads1.msads.net
-ads1.msn.com
 ads2.contentabc.com
 ads2.mediaarmor.com
 ads2.msads.net
-ads2.msn.com
 ads2.opensubtitles.org
 ads3-*.zijieapi.com
 ads3-normal-hl.zijieapi.com
 ads3-normal-lf.zijieapi.com
-ads3-normal-lf.zijieapi.com.skyworth
 ads3-normal-lq.zijieapi.com
 ads3-normal.zijieapi.com
 ads3.fingersoft.net
@@ -15535,7 +15352,6 @@ ads360.cn
 ads5-*.zijieapi.com
 ads5-normal-hl.zijieapi.com
 ads5-normal-lf.zijieapi.com
-ads5-normal-lf.zijieapi.com.skyworth
 ads5-normal-lq.zijieapi.com
 ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net
 ads5-normal.zijieapi.com
@@ -15561,7 +15377,6 @@ adscfg.togothermany.cn
 adsclick.qq.com
 adsclick.yx.js.cn
 adsco.re
-adscript.gmarket.co.kr
 adsdk.9imobi.com
 adsdk.dmzj.com
 adsdk.idmzj.com
@@ -15574,33 +15389,23 @@ adsdkapi.dxys.pro
 adse.test.ximalaya.com
 adse.wsa.ximalaya.com
 adse.ximalaya.com
-adsebs.ximalaya.com
 adsehera.ximalaya.com
-adsence.sogou.com
 adsense.7723.com
 adsense.com
 adsense.google.cn
 adsense.html5.qq.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
-adsensor.org
-adserv.ontek.com.tr
-adserve.work
-adserve2.tom.com
 adserver.com
-adserver.html.it
 adserver.juicyads.com
 adserver.pandora.com
 adserver.unityads.unity3d.com
 adserver.yahoo.com
 adservice.aiyouaiyou.cn
-adservice.google.cn
 adservice.google.com
 adservice.google.com.au
-adservice.huawei.com
 adservice.kugou.com
 adservice.sigmob.cn
-adserviceretry.kglink.cn
 adserviceretry.kugou.com
 adserving-oss.bangdao-tech.com
 adsessionserv.com
@@ -15617,7 +15422,6 @@ adsfs-sdkconfig.heytapimage.com
 adsfs.heytapimage.com
 adsfs.oppomobile.com
 adsgroup.qq.com
-adshare.freedocast.com
 adshare.toutiao.com
 adshmct.qq.com
 adshmmsg.qq.com
@@ -15629,8 +15433,6 @@ adsin.zhangyoubao.com
 adsinstant.com
 adskeeper.co.uk
 adskeeper.com
-adskp.org
-adslot.uc.cn
 adslvfile.qq.com
 adslvseed.qq.com
 adsmart.konka.com
@@ -15649,18 +15451,14 @@ adsmogo.com
 adsmoloco.com
 adsolution.imtt.qq.com
 adsoptimal.com
-adsor.openrunner.com
 adsp.xunlei.com
 adspecs.yahoo.com
 adsqqclick.qq.com
-adsremote.scrippsnetworks.com
 adsrich.qq.com
 adsrv.kurogames.com
 adsrv.lua.pl
 adsrvr.org
-adss.dotdo.net
 adss.video.qq.com
-adss.yahoo.com
 adstage-analytics.herokuapp.com
 adstat.cp11.ott.cibntv.net
 adstat.izuiyou.com
@@ -15673,7 +15471,6 @@ adstore-1252524079.file.myqcloud.com
 adstore-index-1252524079.file.myqcloud.com
 adstracking.shuwenkeji.cn
 adstrategy.biz.weibo.com
-adstream.123.sogoucdn.com
 adstudio-assets.scdn.co
 adstudio.spotify.com
 adsunflower.com
@@ -15681,8 +15478,6 @@ adsunion.com
 adsview.qq.com
 adsview2.qq.com
 adsymptotic.com
-adsyndication.msn.com
-adsys.chinacloudapp.cn
 adsys.nineton.cn
 adsys.sinovision.net
 adsystem.wasu.tv
@@ -15708,7 +15503,6 @@ adtrack.uc.cn
 adtrack.ucweb.com
 adtracker.adfunlink.com
 adtracker.medproad.com
-adtrk.me
 adtx2.cn
 adui.tg.meitu.com
 adukwai.com
@@ -15725,13 +15519,11 @@ adv-sv-stat.focus.cn
 adv.api.mucfc.com
 adv.app.qq.com
 adv.bandi.so
-adv.fjtv.net
 adv.jxnews.com.cn
 adv.s8bbs.com
 adv.sec.intl.miui.com
 adv.sec.miui.com
 adv2.downsave.com
-advapi.ahtv.cn
 adver.qq.com
 adversaldisplay.com
 advert-prod.hyrz.qq.com
@@ -15764,15 +15556,12 @@ advmonitor.tantanapp.com
 advombat.ru
 advserver.cgv.vn
 adwangmai.com
-adwasu.wasu.tv
-adwhirl.com
 adwo.com
 adwords-community.com
 adwords.com
 adwordsexpress.com
 adx-ad-prod.wkanx.com
 adx-ad.smart-tv.cn
-adx-api.hupu.com
 adx-api.jinmo.tech
 adx-bj-req.anythinktech.com
 adx-bj.anythinktech.com
@@ -15785,7 +15574,6 @@ adx-data-u1.ubixioe.com
 adx-data.yfanads.com
 adx-drcn.op.dbankcloud.cn
 adx-open-service.youku.com
-adx-os-req.anythinktech.com
 adx-os.anythinktech.com
 adx-os.bridgeoos.com
 adx-saas.advlion.com
@@ -15794,23 +15582,15 @@ adx-track.adn-plus.com.cn
 adx-track.domob.cn
 adx.ads.heytapmobi.com
 adx.ads.oppomobile.com
-adx.adwangmai.com
 adx.adxglobal.com
 adx.anythinktech.com
-adx.apiok.net
-adx.appsdk.com.cn
-adx.chip.de
 adx.dictapis.cn
-adx.dlads.cn
-adx.domobcdn.com
 adx.halomobi.com
 adx.hupu.com
 adx.jd.com
 adx.kat.ph
 adx.maplehaze.cn
 adx.op.cp18.ott.cibntv.net
-adx.open-adx.com
-adx.oppomobile.com
 adx.pro.cn
 adx.sogaha.cn
 adx.tuia.cn
